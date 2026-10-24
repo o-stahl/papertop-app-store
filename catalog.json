@@ -1,0 +1,1334 @@
+{
+ "format": 1,
+ "apps": [
+  {
+   "id": "backgammon",
+   "name": "Backgammon",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Backgammon against the computer on easy, normal or hard. Standard hitting and bearing off, gammons and backgammons scored, undo within your turn, and saved games.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "dice-five",
+   "tile": [
+    "#F2D2BD",
+    "#D9936A"
+   ],
+   "keywords": "game board dice checkers race computer tavla",
+   "width": 640,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 37406,
+     "sha256": "9313867681dd488d321e73945e64b70ae849e7d6368d6930e56d1c25a139537e",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 100606,
+      "sha256": "0ebcb3be353caa83e63579f40703e01315d3cae462e0f33365a3635b97d08a47",
+      "width": 1280,
+      "height": 1200,
+      "alt": "The board at the start of a game, with the opening roll"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 98842,
+      "sha256": "d2cdf8cb304384b7a69189e0896242bfb02d703c7ac4efbc3ee2612bdade36ab",
+      "width": 1280,
+      "height": 1200,
+      "alt": "A game in progress against the computer, with checkers hit to the bar"
+     }
+    ]
+   },
+   "path": "apps/backgammon",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 38204,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 823,
+     "sha256": "1807e8c6470689b1e368833169755d53249e8fd7aa2e2873cf604e1b083ec1ba"
+    },
+    {
+     "name": "main.js",
+     "size": 30102,
+     "sha256": "ad42c5ce9b03741a8f6382603300b9f53fcf7244537ffe068b0d332a0b76f558"
+    },
+    {
+     "name": "style.css",
+     "size": 7279,
+     "sha256": "59056dbb6addf043d07bb812e878a0979d38dcc63ce54e001cd4d0daa80f95a2"
+    }
+   ]
+  },
+  {
+   "id": "blocks",
+   "name": "Blocks",
+   "version": "1.2.0",
+   "papertop": "1.15",
+   "description": "A falling-block puzzle with hold, a next-piece preview and a ghost of where each piece lands, on a board 12, 14 or 16 cells wide.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "stack-simple",
+   "tile": [
+    "#C8D4FF",
+    "#8FA4FF"
+   ],
+   "keywords": "game falling blocks puzzle",
+   "width": 460,
+   "height": 580,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 29788,
+     "sha256": "bc8549f9b41dda108dfb4e1f771b405266fa03c460aeda402d3c12ef06403d67",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 37944,
+      "sha256": "b2a006528f5bc00782d63e7f235a06e31a256176f67edbfe9375ef0b3a30f44d",
+      "width": 920,
+      "height": 1160,
+      "alt": "Pieces stacking up, with the next piece, hold and the ghost of where it lands"
+     }
+    ]
+   },
+   "path": "apps/blocks",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 14533,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 683,
+     "sha256": "770856490ffb0ad9f0f66e3ac63d848ab3dbad13c3a2c2f873ce1e3e489834cd"
+    },
+    {
+     "name": "main.js",
+     "size": 12015,
+     "sha256": "e45d2a54f397588ad215a2fbff6e3bae1a3fc62b81b5fcae0f74c9023e9ac878"
+    },
+    {
+     "name": "style.css",
+     "size": 1835,
+     "sha256": "fa8bb7e7159aaf06fb51ac1016c708b63f30c6b59139307e5a9eedf32f3cb359"
+    }
+   ]
+  },
+  {
+   "id": "boxing",
+   "name": "Knockout",
+   "version": "1.2.0",
+   "papertop": "1.15",
+   "description": "8-bit boxing seen from behind your fighter: read each opponent's tell, dodge, block and counter through six bouts, then defend your title.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "boxing-glove",
+   "tile": [
+    "#FFD6E0",
+    "#E8577A"
+   ],
+   "keywords": "game boxing boxer fight punch knockout arcade retro",
+   "width": 480,
+   "height": 560,
+   "fullscreen": "landscape",
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 25164,
+     "sha256": "b21f86544f458c1a851673c999be787f898c652f3d810417c5b154763d14a259",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 34552,
+      "sha256": "61de771b990d95ecdc692c0f67c76ca04e71bec70bc8cd07daef6b8b093c8d97",
+      "width": 960,
+      "height": 1120,
+      "alt": "The first opponent’s card before the bout"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 29922,
+      "sha256": "8908281796cd4d0cbd28c64f17bf978006f783bf3dcfcb6d109fa6f79a9d69c6",
+      "width": 960,
+      "height": 1120,
+      "alt": "In the ring, seen from behind your boxer"
+     }
+    ]
+   },
+   "path": "apps/boxing",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 42678,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 791,
+     "sha256": "82a336bd4672b371a3ccd771d2eeb50c63fae0e60813bd9d3d513d6c9d21a97f"
+    },
+    {
+     "name": "main.js",
+     "size": 36714,
+     "sha256": "d3f2262d74d21642141c3427ac2562d5209f1390052f9559c2f4a956e96e710e"
+    },
+    {
+     "name": "style.css",
+     "size": 5173,
+     "sha256": "61d5a3bf7170dd56264dd3b04a93b6dc27ee8ebe4ac25622e59286ec82c5e175"
+    }
+   ]
+  },
+  {
+   "id": "bricks",
+   "name": "Bricks",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Keep the ball up with your paddle and clear the wall. Each level adds a row and more speed, two-hit bricks appear from level 3, and you get three lives.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "wall",
+   "tile": [
+    "#F4B8D8",
+    "#F07FB5"
+   ],
+   "keywords": "game bricks brick breaker paddle ball",
+   "width": 400,
+   "height": 560,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 19914,
+     "sha256": "13f96804a17fadbc20067dccdf727bf4b0d7397b140f951b9d9cadc391785b93",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 19634,
+      "sha256": "85f1354512ae142e3ef4518fd01614d3bbf96a2477c3ef02eaf266f0c3000709",
+      "width": 800,
+      "height": 1120,
+      "alt": "The ball in play against a wall of bricks"
+     }
+    ]
+   },
+   "path": "apps/bricks",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 11084,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 673,
+     "sha256": "c569603be4a4ded49f55526a3b031d8fdaf6f54972f36d8cf7c75f859cbec70b"
+    },
+    {
+     "name": "main.js",
+     "size": 9577,
+     "sha256": "056067c9f90e18a0c2800e7c68ed7ac97edb52fb707f4e6853ec8e0a335f839b"
+    },
+    {
+     "name": "style.css",
+     "size": 834,
+     "sha256": "2126d695e55b09bf4931b8453ca1c6456137e54efdfa20314da385bf910f5838"
+    }
+   ]
+  },
+  {
+   "id": "checkers",
+   "name": "Checkers",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Play checkers, also known as English draughts, against the computer on three levels. Forced captures, multi-jumps, crowned kings and take-back of your moves.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "checkerboard",
+   "tile": [
+    "#FFCFC4",
+    "#F2917E"
+   ],
+   "keywords": "game draughts board computer",
+   "width": 540,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 42852,
+     "sha256": "0256a3efe82c769a9b36a6142218fc47ff046735b5f903591a8803524733f82f",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 84684,
+      "sha256": "bffce01bba1a4a2521bbbe1ca9ca6171bafbb44865f35efa79eac0329658135a",
+      "width": 1080,
+      "height": 1200,
+      "alt": "Checkers against the computer, a few moves in"
+     }
+    ]
+   },
+   "path": "apps/checkers",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 22032,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 710,
+     "sha256": "ff74d5b4b011ca248fd64714eb19d98f06e41b3958531dd3792b75a06b1953b1"
+    },
+    {
+     "name": "main.js",
+     "size": 19545,
+     "sha256": "e667e1d765f26458e7690bf3b8cf94cbd00086a79d7bee21d10319246cd4648b"
+    },
+    {
+     "name": "style.css",
+     "size": 1777,
+     "sha256": "a2714db8007ab987477c52353548ba3a7e28c58430104348f4af969601abd6d6"
+    }
+   ]
+  },
+  {
+   "id": "chess",
+   "name": "Chess",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Play chess against a computer engine on easy, normal or hard. Choose White, Black or alternate, with a move list, captured pieces, take-back and saved games.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "horse",
+   "tile": [
+    "#E6DCCB",
+    "#BFA888"
+   ],
+   "keywords": "game chess board computer strategy",
+   "width": 620,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 27404,
+     "sha256": "09b8b2f0eacd3db24a30ebd7c78c207f383b7cf788deb6fd9024efdc4cf772ff",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 58628,
+      "sha256": "ae8f453434d499c55ab41a5c1fb770e6c457965364884eb0392a5f7d1a57233a",
+      "width": 1240,
+      "height": 1200,
+      "alt": "A game against the computer, a few moves in, with the last move marked"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 60530,
+      "sha256": "900af23fe14c714af64d1ceff0b2176552b738ff9882875374d9f66e818bbba5",
+      "width": 1240,
+      "height": 1200,
+      "alt": "A piece selected, with the squares it can move to marked"
+     }
+    ]
+   },
+   "path": "apps/chess",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 41805,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 821,
+     "sha256": "c402e6594e655a0cb7a57ca0552530d63f3ce9b64bb907e7dd3ea9ea3ab04a23"
+    },
+    {
+     "name": "main.js",
+     "size": 39001,
+     "sha256": "fd3f784336fe80cd488895912d542d59f4e718d335d39278faf98c85621dd1dc"
+    },
+    {
+     "name": "style.css",
+     "size": 1983,
+     "sha256": "8ce842541d3b324f87d72b11d33bc5664734da064165bbf92e7846171a9dcc89"
+    }
+   ]
+  },
+  {
+   "id": "flashcards",
+   "name": "Flashcards",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Study two-sided flashcards scheduled by spaced repetition, grade answers from Again to Easy, import cards from CSV, and track your streak and stats.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "cards-three",
+   "tile": [
+    "#C3EDE3",
+    "#48C2A2"
+   ],
+   "keywords": "study learn memorize spaced repetition cards quiz deck language",
+   "permissions": {
+    "folders": [
+     "~/Documents/Flashcards:write"
+    ]
+   },
+   "width": 720,
+   "height": 560,
+   "single": true,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 18832,
+     "sha256": "9700fc443c46200be508dcc1bafdbee2c02da863f61717eb713e407e48e46127",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 30980,
+      "sha256": "35174ac48df226080283242bfa2a1c7409dfe6b36ce47baf22363546b8409af4",
+      "width": 1440,
+      "height": 1120,
+      "alt": "The deck list with new, learning and due counts"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 30390,
+      "sha256": "c1015db843762211f267807b3eb4afcdf7fb14eb52ed8fac3e82cce4d1b93dfe",
+      "width": 1440,
+      "height": 1120,
+      "alt": "A card turned over, with the grades Again, Hard, Good and Easy"
+     }
+    ]
+   },
+   "path": "apps/flashcards",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 44481,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 1028,
+     "sha256": "e9df9764358610360df0ee142b3acb27cafecb1434d030fabfd40ed7f450b357"
+    },
+    {
+     "name": "main.js",
+     "size": 32848,
+     "sha256": "30477fd74241cc74ad6b49c647208d7954dc779bdf65a10bdcefbc361974270f"
+    },
+    {
+     "name": "style.css",
+     "size": 10605,
+     "sha256": "bc57cab2b366414e0df3d9f1f5c7403f3d98f9d6ff5bafecc0f117b570003a80"
+    }
+   ]
+  },
+  {
+   "id": "fourrow",
+   "name": "Four in a Row",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Drop discs into a seven-column, six-row grid and line up four before the computer does. Three levels, number keys 1 to 7 and a running win tally.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "circles-four",
+   "tile": [
+    "#F7E08A",
+    "#FFD23F"
+   ],
+   "keywords": "game four in a row line board computer",
+   "width": 440,
+   "height": 520,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 50074,
+     "sha256": "91ae596db00a86f9d277098f96aef9570de98eb510e482e9399d1dfb9e930a2b",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 74216,
+      "sha256": "dfb19e67cda7d03fbf0c8f02e3f8b98a603c4bf009f4dc9db9d6b740edb49250",
+      "width": 880,
+      "height": 1040,
+      "alt": "Four in a Row against the computer, discs stacking up"
+     }
+    ]
+   },
+   "path": "apps/fourrow",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 10533,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 695,
+     "sha256": "4795afdf2f432ad38f5039e14d21cb27c3ad3aefcffa091301f3a83d718371e5"
+    },
+    {
+     "name": "main.js",
+     "size": 7497,
+     "sha256": "e9dac2cb404a6e245e942316aac4b1f7a9a8b306aef5d9454cb22cb6787e245d"
+    },
+    {
+     "name": "style.css",
+     "size": 2341,
+     "sha256": "62f064e1532b2f0bf2c5b41093036f5ee702830c242276d9b5d26feda1c5e961"
+    }
+   ]
+  },
+  {
+   "id": "hangman",
+   "name": "Hangman",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Guess the word a letter at a time before the figure is drawn. Over 400 common words in 11 categories, one hint per word and a running win streak.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "person-simple",
+   "tile": [
+    "#EAD9F7",
+    "#C29BEB"
+   ],
+   "keywords": "game word guess letters categories",
+   "width": 520,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 17644,
+     "sha256": "9a7d6e36b11b464bacde8f386673fe84a67a6fb70181131991e49d92d9284b86",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 36224,
+      "sha256": "8e5c3c79e89d6b88d6f9718b7d7823b34715e216684eb645609b0c731c98474d",
+      "width": 1040,
+      "height": 1200,
+      "alt": "A word half guessed, with the used letters marked"
+     }
+    ]
+   },
+   "path": "apps/hangman",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 18388,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 682,
+     "sha256": "be318b4946b63823779d6587a815544b697859640e2cb912ab108bbf8f6609be"
+    },
+    {
+     "name": "main.js",
+     "size": 13201,
+     "sha256": "5110a74b4fe3102c2e46724ec8d499752053bfa6aecb0a3a18a8bc030eb05e4b"
+    },
+    {
+     "name": "style.css",
+     "size": 4505,
+     "sha256": "37f1687e9b59bc982ae3b36eddd6a536bef425cd9fdc05675d88c8c2c7d3d04e"
+    }
+   ]
+  },
+  {
+   "id": "mahjong",
+   "name": "Mahjong",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Clear Mahjong solitaire layouts by matching pairs of free tiles. Turtle, Pyramid and Little layouts, solvable deals, hints, undo, shuffle and best times.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "yin-yang",
+   "tile": [
+    "#C7E3DA",
+    "#6FB39C"
+   ],
+   "keywords": "game mahjong solitaire tiles pairs puzzle",
+   "width": 760,
+   "height": 580,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 59538,
+     "sha256": "d428c0862cecd8f06940eb9fe3f0ce3fe8ebd13b689ad54613f5b13672cf1ba2",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 138774,
+      "sha256": "41a7f6f4481c4acf0f592fa0f6570465b9bd028a5ca1774f05a95ede666ab521",
+      "width": 1520,
+      "height": 1160,
+      "alt": "A Turtle layout of mahjong tiles, ready to clear"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 121840,
+      "sha256": "62cc3fbacdb94c23a7954b2e22e189c8f400b83c4a8f82446e7fe4f11c5dcd54",
+      "width": 1520,
+      "height": 1160,
+      "alt": "Pairs of free tiles cleared from the layout, with the pair count going down"
+     }
+    ]
+   },
+   "path": "apps/mahjong",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 25087,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 803,
+     "sha256": "885cdc7d0ca296978d93a7b5e994d636395fe07c9a1f64d45e18136d8c068c3b"
+    },
+    {
+     "name": "main.js",
+     "size": 20886,
+     "sha256": "94152aa2f744b305bfb3e81273e6a085053848e58a7526ff8233b36748329270"
+    },
+    {
+     "name": "style.css",
+     "size": 3398,
+     "sha256": "97ad7ffd6135782234a1362d649e7f783022fd47a33b2cf7cf1f7a4464fa504b"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "name": "Memory",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Turn over two cards at a time and find every matching pair in as few turns as you can. Play a 4 × 4 board with 8 pairs or 6 × 6 with 18.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "cards",
+   "tile": [
+    "#D9CCFF",
+    "#B39DFF"
+   ],
+   "keywords": "game cards pairs match concentration",
+   "width": 400,
+   "height": 520,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 58560,
+     "sha256": "e997445b6545bd39e614a1cc7ed9323032d744548dae9d7417614f88cadab466",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 107072,
+      "sha256": "37ec16e719e01bd38e4ee7cbb14d17752571a2d092605991841897cce138c0de",
+      "width": 800,
+      "height": 1040,
+      "alt": "Two cards turned over in a game of Memory"
+     }
+    ]
+   },
+   "path": "apps/memory",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 8503,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 659,
+     "sha256": "6738e7734d572a60e7fb612bff9020b219b13320a8d6d3b43ee2074dd2d839fe"
+    },
+    {
+     "name": "main.js",
+     "size": 5602,
+     "sha256": "2c7986e20abf935c73e169c33a8e857d347bbba21a60a438c0abea4dd8f444b6"
+    },
+    {
+     "name": "style.css",
+     "size": 2242,
+     "sha256": "943425245274dd8c4d80c11075daf607aed98261748dd78cf3393b32936e97e3"
+    }
+   ]
+  },
+  {
+   "id": "nonogram",
+   "name": "Nonogram",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Solve generated nonogram (paint by numbers) puzzles at 5 × 5, 10 × 10 or 15 × 15. Each has one solution you can reach without guessing.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "grid-four",
+   "tile": [
+    "#CFE0F0",
+    "#5E8FC7"
+   ],
+   "keywords": "game nonogram paint by numbers logic puzzle picture",
+   "width": 560,
+   "height": 640,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 18768,
+     "sha256": "060a3e8618d4940f9ca5dab9c7d05d0d9a6a24ab9c8cfe057950942d748a4c66",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 27806,
+      "sha256": "c213a857fe91803d7e3dd28611b78e631c630364a1bcbb4a8fc40879439b4cda",
+      "width": 1120,
+      "height": 1280,
+      "alt": "A 10 × 10 nonogram with its row and column clues"
+     }
+    ]
+   },
+   "path": "apps/nonogram",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 23394,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 690,
+     "sha256": "03d82a95e0e0d251a29f97c6107f7eca44dc012cbfaba448047c6213600a4170"
+    },
+    {
+     "name": "main.js",
+     "size": 17799,
+     "sha256": "94ae5f37d6085445a31b4f46912ad30c074463525258dfc0e873300473bc8047"
+    },
+    {
+     "name": "style.css",
+     "size": 4905,
+     "sha256": "b93a719e1b3aeb0eb90a0ddfe2c63d77ea82c5d4037b2af52df04b2b97b82e37"
+    }
+   ]
+  },
+  {
+   "id": "piano",
+   "name": "Piano",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Play an on-screen piano, write notes in a piano roll and record multitrack loops with synth and drum sounds. Songs save as .tune files in your browser.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "piano-keys",
+   "tile": [
+    "#B8F0E6",
+    "#53D6D6"
+   ],
+   "keywords": "music synth audio daw piano roll record tracks beat",
+   "width": 900,
+   "height": 620,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 34398,
+     "sha256": "a8e07c4738b98825378ca2f5f2700178c24d3be56dd6b20c422fb119f07214d2",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 66382,
+      "sha256": "41fe68a572af2837f83da95f413d3564ad3e49c0141539fd5608ebd1d514f115",
+      "width": 1600,
+      "height": 1102,
+      "alt": "A song in the piano roll, with drums, keys, lead and bass tracks"
+     }
+    ]
+   },
+   "path": "apps/piano",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 41960,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 759,
+     "sha256": "cb22b784b52d841819b444261908c7ffb6c824677fb4518562105e3241bd5c4f"
+    },
+    {
+     "name": "main.js",
+     "size": 32494,
+     "sha256": "2a15ea6df30922870628239e3859cdbd29352d07ed9d9b1e7b1355ee9c32a45d"
+    },
+    {
+     "name": "style.css",
+     "size": 8707,
+     "sha256": "2ed429d6bbca1fce454883edccf36ca75c378420fe51b7669abf132306136d25"
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "name": "Radio",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Listen to live internet radio from the radio-browser.info directory. Browse by genre or country, search by name and keep favorite stations.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "radio",
+   "tile": [
+    "#FFD48A",
+    "#F5A524"
+   ],
+   "keywords": "internet radio stations stream music live fm",
+   "permissions": {
+    "network": [
+     "*"
+    ]
+   },
+   "width": 720,
+   "height": 580,
+   "single": true,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 57490,
+     "sha256": "0ce033933949fdfaf82848943ac17b305ea1cb119889d0d84ad96b567cdfe0a8",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 109348,
+      "sha256": "8ab1fc6f9fe5e1f58092554d15f675bf29e2373c6d45c6bd7ad0b0e55618ac5b",
+      "width": 1440,
+      "height": 1160,
+      "alt": "Browsing stations by genre, with the player at the bottom"
+     }
+    ]
+   },
+   "path": "apps/radio",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 28534,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 737,
+     "sha256": "a18f3aad4f47d1126c4762519d7d5ee4ff0b25cb5544ec827ecf145df9ec4333"
+    },
+    {
+     "name": "main.js",
+     "size": 20097,
+     "sha256": "9b8b1950a914208aaa4c066c76682510660445dadcde1b1800fa37ce43041f46"
+    },
+    {
+     "name": "style.css",
+     "size": 7700,
+     "sha256": "8e3f0af0bdc76b1ca0bffc69f2a991bbc5f8f41b23df157c0655e7dff69675d1"
+    }
+   ]
+  },
+  {
+   "id": "reversi",
+   "name": "Reversi",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Play Reversi against the computer on easy, normal or hard. Legal moves are marked, passes are handled for you, and you can take back moves and save games.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "circle-half",
+   "tile": [
+    "#D2E8E4",
+    "#7FBFB3"
+   ],
+   "keywords": "game board discs flip computer",
+   "width": 520,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 54136,
+     "sha256": "9ca8cb326f24aed54102356d96a9c797f8b0b11d6dd0c46ab09580f446cd237b",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 77910,
+      "sha256": "e2aca8d01f7d4c6fdbf5e7fc6e76379dfd3bac4082410c159b59da6d4a1c435c",
+      "width": 1040,
+      "height": 1200,
+      "alt": "Reversi mid-game, with your legal moves marked"
+     }
+    ]
+   },
+   "path": "apps/reversi",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 17994,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 707,
+     "sha256": "1ce4431987ed626415660fee72eb41e999e91593e1650bab5fc7acd990116be8"
+    },
+    {
+     "name": "main.js",
+     "size": 14748,
+     "sha256": "214a0dc6c9fa463f33d0fe609ecc29d38b92d0facfe02d8f8e8a618d7c3b49ee"
+    },
+    {
+     "name": "style.css",
+     "size": 2539,
+     "sha256": "c2043ca91d486b19911ef01cc4205bb9c4f2972891e6156cb2e5a5d8e1ea4b54"
+    }
+   ]
+  },
+  {
+   "id": "salpakan",
+   "name": "Salpakan",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Play Salpakan, the Filipino Game of the Generals, against the computer: 21 pieces of hidden rank per side on a 9 × 8 board, an arbiter and three levels.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "medal-military",
+   "tile": [
+    "#D6E4C3",
+    "#9DBF6E"
+   ],
+   "keywords": "game generals board strategy army ranks hidden computer filipino",
+   "width": 480,
+   "height": 640,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 42400,
+     "sha256": "cb503897f8ec0d7c9486d6f1dbe8d793e4543d7904f2cec1fbbbe2f705ba1174",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 128040,
+      "sha256": "d155d87cc63d64f3b67fe4bc6276dbc847a007b519217e60cd56fae8cce3df22",
+      "width": 960,
+      "height": 1280,
+      "alt": "Arranging your hidden army before the game starts"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 111106,
+      "sha256": "5c348f55b9b7395948ae9a5daa06eee996f9d25651031200b8c2e81e66b3cc45",
+      "width": 960,
+      "height": 1280,
+      "alt": "A game in progress: your ranks shown, the computer’s hidden"
+     }
+    ]
+   },
+   "path": "apps/salpakan",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 33136,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 821,
+     "sha256": "76317306726c73c7af835f4d8da02815389cdfa4b415514bf2caa9db1aeabc1d"
+    },
+    {
+     "name": "main.js",
+     "size": 27285,
+     "sha256": "e9166b74d048731529dbd81787393cf59827f930374331197015e876195b6a3f"
+    },
+    {
+     "name": "style.css",
+     "size": 5030,
+     "sha256": "5b49863ee38d264ed5f39d10ad765bce7c1d44c19f6196861777a180e12d1c10"
+    }
+   ]
+  },
+  {
+   "id": "snake",
+   "name": "Snake",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Steer the snake to the food on a 20 by 20 grid, grow with every bite and keep clear of your own tail. The edges wrap around. Arrows, WASD or swipes.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "game-controller",
+   "tile": [
+    "#D7F5A8",
+    "#9BDB5A"
+   ],
+   "keywords": "game",
+   "width": 400,
+   "height": 500,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 19212,
+     "sha256": "43f4ba78b3958275672dd94d63d7b95d8cb76a108786ff8a76bc84be0de95294",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 12482,
+      "sha256": "5b9643e2ad7bf0acccbffd0f758181e402c1bd10f96b557e198f6880ecd0cbfb",
+      "width": 800,
+      "height": 1000,
+      "alt": "A long snake on its 20 by 20 grid, heading for the next food"
+     }
+    ]
+   },
+   "path": "apps/snake",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 8148,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 664,
+     "sha256": "821b747d11078420d81c320947c4ba56b869afc0c33c65229aa433a16fe3e7d3"
+    },
+    {
+     "name": "main.js",
+     "size": 6298,
+     "sha256": "d883d64c6efd91e930365c61328f4def2ec6f105c70d96b99c74c47a241321c6"
+    },
+    {
+     "name": "style.css",
+     "size": 1186,
+     "sha256": "7775611e5e56b89c2cfaa0efb9f9792abb3424f618ba59e9fe8e519aab27000f"
+    }
+   ]
+  },
+  {
+   "id": "sudoku",
+   "name": "Sudoku",
+   "version": "1.2.0",
+   "papertop": "1.15",
+   "description": "Generated Sudoku puzzles at easy, medium and hard, each with exactly one solution. Pencil notes, clash marking, undo, keyboard play and best times.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "grid-nine",
+   "tile": [
+    "#BFE8D4",
+    "#6FD1A6"
+   ],
+   "keywords": "game puzzle numbers logic",
+   "width": 420,
+   "height": 600,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 18570,
+     "sha256": "36ab6a971feceade4dfd47cff42d4eacb6fee27ec75ddc69387ab388372b04f9",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 30532,
+      "sha256": "02f42cb4597a40c8a6ce82a7815ce1c6511becc71901ece41699ce264a542b89",
+      "width": 840,
+      "height": 1200,
+      "alt": "A new Sudoku puzzle with the number pad"
+     },
+     {
+      "name": "store/2.webp",
+      "size": 32118,
+      "sha256": "13f62025e871f6f1a797f680eae0bcbf96aab36dc68579d9cdb65a2461c18738",
+      "width": 840,
+      "height": 1200,
+      "alt": "Pencil notes in some of the empty cells"
+     }
+    ]
+   },
+   "path": "apps/sudoku",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 15563,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 735,
+     "sha256": "634abe69143c2321ab30007daa9230ed6fe4a3716350dc25d7c95137fcd09873"
+    },
+    {
+     "name": "main.js",
+     "size": 12429,
+     "sha256": "4eb8793b3dd04ca6eab20d1d4311bb4f2e1210c2f142ea45d02bd4ae5707750f"
+    },
+    {
+     "name": "style.css",
+     "size": 2399,
+     "sha256": "d643add9f76d85e44da7a17b3d8587c29380b21c2fd7aac658ec44f4bbc0bac8"
+    }
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "name": "Whiteboard",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Draw flowcharts, diagrams and mind maps on an endless canvas with shapes, sticky notes and connectors. Save .board files and export PNG or SVG images.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "chalkboard-simple",
+   "tile": [
+    "#D5DDEA",
+    "#98AACB"
+   ],
+   "keywords": "whiteboard canvas sticky notes diagram mind map flowchart sketch draw brainstorm board connector",
+   "width": 960,
+   "height": 640,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 28496,
+     "sha256": "91d5945d4f83941ee2c7e9bc66fee49ad465f42a15d11b5319372c81917fa190",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 41420,
+      "sha256": "6cf4864d84941b0af3492a58f7562768bf7e271fbc5b08e73dcb37fa2d949047",
+      "width": 1600,
+      "height": 1067,
+      "alt": "A flowchart on the board, with shapes, notes and connectors"
+     }
+    ]
+   },
+   "path": "apps/whiteboard",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 81019,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 883,
+     "sha256": "7c0a7e0397f85dc7e605e40d7ff5a92ca320a61b8c71e03251056e722c6c23c5"
+    },
+    {
+     "name": "main.js",
+     "size": 75013,
+     "sha256": "ccc72897bdb1a6e98845d6000ed65a553868700ebe74fc06058d8cc7f40761c8"
+    },
+    {
+     "name": "style.css",
+     "size": 5123,
+     "sha256": "9ae56e446f8097f10f8a66de32849010975e6c47a9668f0fce25cfd7c6436b6c"
+    }
+   ]
+  },
+  {
+   "id": "wiki",
+   "name": "Wiki",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Read English Wikipedia in a clean window: search with suggestions, section contents, back and forward, plus the featured article and picture of the day.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "book-open",
+   "tile": [
+    "#E8DCC8",
+    "#C9B38F"
+   ],
+   "keywords": "wikipedia encyclopedia read search",
+   "permissions": {
+    "network": [
+     "en.wikipedia.org",
+     "*.wikimedia.org"
+    ]
+   },
+   "width": 780,
+   "height": 580,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 45996,
+     "sha256": "7443b1579354ff07bb39dde274126c8a9bc99485b0c5ee94837fe33cd7766246",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 103806,
+      "sha256": "3530e9db56aeb4b646dfca5b635f21d58947c208419fdae0af7ebad8c86f1ab5",
+      "width": 1560,
+      "height": 1160,
+      "alt": "The Bicycle article, with its infobox photo and links to follow"
+     }
+    ]
+   },
+   "path": "apps/wiki",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 34805,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 764,
+     "sha256": "77cb4a7d9d5c07dc7cb00942bf00489b2a320e0f702b874e0f28b0d826b59d0c"
+    },
+    {
+     "name": "main.js",
+     "size": 23860,
+     "sha256": "ea6affea340e5430b4d0a518c2623cc75fd7af0488e106a8f93941fdf2bda75b"
+    },
+    {
+     "name": "style.css",
+     "size": 10181,
+     "sha256": "aeedaace2e345937c1a80008d1d9972daeaf7f0a6a23452365b801f37cb5c1d1"
+    }
+   ]
+  },
+  {
+   "id": "worddice",
+   "name": "Word Dice",
+   "version": "1.1.0",
+   "papertop": "1.15",
+   "description": "Shake a 4 × 4 or 5 × 5 grid of letter dice and find words in chains of touching dice within three minutes, then see every word you missed.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "dice-four",
+   "tile": [
+    "#FFE3A3",
+    "#FFC24D"
+   ],
+   "keywords": "game word letters dice find grid",
+   "width": 640,
+   "height": 580,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 22652,
+     "sha256": "e4cb1e5ad29f6fef585b4c7d125f247f9d55ba144228d776be9cb13be9ec2739",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 39438,
+      "sha256": "d9e43db1ddde5572d7a2b56dcc4898112c425e61ba670b6804ca5aa97aa1046e",
+      "width": 1280,
+      "height": 1160,
+      "alt": "A 4 × 4 grid of letter dice with the clock running"
+     }
+    ]
+   },
+   "path": "apps/worddice",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 23249,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 676,
+     "sha256": "f332723f9568725e953456dba0e212ae04901fa6341c9e9226900ecaba95caee"
+    },
+    {
+     "name": "main.js",
+     "size": 16928,
+     "sha256": "1497c1ad5a6316ab4c8e954f1956d28e487cc9d2a1b618f472b9f628946e63d1"
+    },
+    {
+     "name": "style.css",
+     "size": 5645,
+     "sha256": "60916b19523d510b36e79cc3b5051791f055d288fa1f109cfb5effeb3ad3ad27"
+    }
+   ]
+  },
+  {
+   "id": "wordguess",
+   "name": "Guesswork",
+   "version": "1.2.0",
+   "papertop": "1.15",
+   "description": "Guess the five-letter word in six tries. A daily word shared by every player, unlimited practice words, hard mode, streak stats and a shareable result.",
+   "author": "Otto Stahl",
+   "license": "MIT",
+   "icon": "squares-four",
+   "tile": [
+    "#E0F2D0",
+    "#A8D98A"
+   ],
+   "keywords": "game word guess five letters daily puzzle",
+   "width": 420,
+   "height": 640,
+   "store": {
+    "cover": {
+     "name": "store/cover.webp",
+     "size": 29136,
+     "sha256": "c3a375f16836b85402e9f9ec88d1adbc4edeb34f67f39bc8454a30c9605afddb",
+     "width": 1200,
+     "height": 600
+    },
+    "screenshots": [
+     {
+      "name": "store/1.webp",
+      "size": 57040,
+      "sha256": "f705e94e73334dedf811ba0470e7efb3e7991ae22b9159fa4de9771bd2c52f7f",
+      "width": 840,
+      "height": 1280,
+      "alt": "Three guesses in, with the letters marked in place, elsewhere or not in the word"
+     }
+    ]
+   },
+   "path": "apps/wordguess",
+   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "updated": "2026-10-25",
+   "size": 32265,
+   "files": [
+    {
+     "name": "app.json",
+     "size": 729,
+     "sha256": "404fcf94c52fb2bfce490893d0e4653f3e6dd954c41e80142b463f6764733b18"
+    },
+    {
+     "name": "main.js",
+     "size": 25110,
+     "sha256": "4ae600255798475150bb71419bb6a7df6d816699b8d879d032782a61461e0d09"
+    },
+    {
+     "name": "style.css",
+     "size": 6426,
+     "sha256": "b967e3eb30c14899baf2f5ac9f8edf23a640aaac662a0a8e1f2ca3d32ac9f497"
+    }
+   ]
+  }
+ ]
+}

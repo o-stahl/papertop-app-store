@@ -18,6 +18,11 @@
    "width": 640,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board",
+     "strategy"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 37406,
@@ -45,14 +50,14 @@
     ]
    },
    "path": "apps/backgammon",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 38204,
+   "size": 38256,
    "files": [
     {
      "name": "app.json",
-     "size": 823,
-     "sha256": "1807e8c6470689b1e368833169755d53249e8fd7aa2e2873cf604e1b083ec1ba"
+     "size": 875,
+     "sha256": "b54ff2e249719941c2e1984622d1d68a5bafaec617ad37e4e2e528770a3e24c3"
     },
     {
      "name": "main.js",
@@ -83,6 +88,11 @@
    "width": 460,
    "height": 580,
    "store": {
+    "category": "Games",
+    "tags": [
+     "arcade",
+     "puzzle"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 29788,
@@ -102,14 +112,14 @@
     ]
    },
    "path": "apps/blocks",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 14533,
+   "size": 14584,
    "files": [
     {
      "name": "app.json",
-     "size": 683,
-     "sha256": "770856490ffb0ad9f0f66e3ac63d848ab3dbad13c3a2c2f873ce1e3e489834cd"
+     "size": 734,
+     "sha256": "bc166ceee3ca1b0b89214419297f1d9bf2cedd57a09d2f4630481f6a0e6c3192"
     },
     {
      "name": "main.js",
@@ -141,6 +151,11 @@
    "height": 560,
    "fullscreen": "landscape",
    "store": {
+    "category": "Games",
+    "tags": [
+     "arcade",
+     "sports"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 25164,
@@ -168,14 +183,14 @@
     ]
    },
    "path": "apps/boxing",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 42678,
+   "size": 42729,
    "files": [
     {
      "name": "app.json",
-     "size": 791,
-     "sha256": "82a336bd4672b371a3ccd771d2eeb50c63fae0e60813bd9d3d513d6c9d21a97f"
+     "size": 842,
+     "sha256": "b3bd2fa50a3686e7a7e85a224751199496923c0097958190cf112a516b44f643"
     },
     {
      "name": "main.js",
@@ -206,6 +221,10 @@
    "width": 400,
    "height": 560,
    "store": {
+    "category": "Games",
+    "tags": [
+     "arcade"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 19914,
@@ -225,14 +244,14 @@
     ]
    },
    "path": "apps/bricks",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 11084,
+   "size": 11125,
    "files": [
     {
      "name": "app.json",
-     "size": 673,
-     "sha256": "c569603be4a4ded49f55526a3b031d8fdaf6f54972f36d8cf7c75f859cbec70b"
+     "size": 714,
+     "sha256": "0ee71e7952c5d74b170cb7f238e1241e309be32de6530ca7d15f06ad84de857c"
     },
     {
      "name": "main.js",
@@ -263,6 +282,11 @@
    "width": 540,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board",
+     "strategy"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 42852,
@@ -282,14 +306,14 @@
     ]
    },
    "path": "apps/checkers",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 22032,
+   "size": 22084,
    "files": [
     {
      "name": "app.json",
-     "size": 710,
-     "sha256": "ff74d5b4b011ca248fd64714eb19d98f06e41b3958531dd3792b75a06b1953b1"
+     "size": 762,
+     "sha256": "8997754e7bc4a9bd921359dc2c937c5290d2b5d8a771b032c87a22573fe1a518"
     },
     {
      "name": "main.js",
@@ -320,6 +344,11 @@
    "width": 620,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board",
+     "strategy"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 27404,
@@ -347,14 +376,14 @@
     ]
    },
    "path": "apps/chess",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 41805,
+   "size": 41857,
    "files": [
     {
      "name": "app.json",
-     "size": 821,
-     "sha256": "c402e6594e655a0cb7a57ca0552530d63f3ce9b64bb907e7dd3ea9ea3ab04a23"
+     "size": 873,
+     "sha256": "6539d5ec8a9084cb9ef06c367cee3054a3039b371b3692079f22929af31c5dbe"
     },
     {
      "name": "main.js",
@@ -391,6 +420,10 @@
    "height": 560,
    "single": true,
    "store": {
+    "category": "Work",
+    "tags": [
+     "study"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 18832,
@@ -418,14 +451,14 @@
     ]
    },
    "path": "apps/flashcards",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 44481,
+   "size": 44520,
    "files": [
     {
      "name": "app.json",
-     "size": 1028,
-     "sha256": "e9df9764358610360df0ee142b3acb27cafecb1434d030fabfd40ed7f450b357"
+     "size": 1067,
+     "sha256": "fa01fd60cd97f1d2113cf400589d7c9c0941a30fd287cde029676039ed22f86e"
     },
     {
      "name": "main.js",
@@ -456,6 +489,10 @@
    "width": 440,
    "height": 520,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 50074,
@@ -475,14 +512,14 @@
     ]
    },
    "path": "apps/fourrow",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 10533,
+   "size": 10573,
    "files": [
     {
      "name": "app.json",
-     "size": 695,
-     "sha256": "4795afdf2f432ad38f5039e14d21cb27c3ad3aefcffa091301f3a83d718371e5"
+     "size": 735,
+     "sha256": "15e9434e63f1919a2a00d6997e391fc18e409ceb0346148fc188bf11937c503f"
     },
     {
      "name": "main.js",
@@ -513,6 +550,10 @@
    "width": 520,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "word"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 17644,
@@ -532,14 +573,14 @@
     ]
    },
    "path": "apps/hangman",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 18388,
+   "size": 18427,
    "files": [
     {
      "name": "app.json",
-     "size": 682,
-     "sha256": "be318b4946b63823779d6587a815544b697859640e2cb912ab108bbf8f6609be"
+     "size": 721,
+     "sha256": "1eb1020e3615a358f24eae8f21fd3b11747f806987520aef4d5585beb2e7dd3c"
     },
     {
      "name": "main.js",
@@ -570,6 +611,10 @@
    "width": 760,
    "height": 580,
    "store": {
+    "category": "Games",
+    "tags": [
+     "puzzle"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 59538,
@@ -597,14 +642,14 @@
     ]
    },
    "path": "apps/mahjong",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 25087,
+   "size": 25128,
    "files": [
     {
      "name": "app.json",
-     "size": 803,
-     "sha256": "885cdc7d0ca296978d93a7b5e994d636395fe07c9a1f64d45e18136d8c068c3b"
+     "size": 844,
+     "sha256": "d2a5e60862e66428e47275d5dcedc0b0bef205ddfd37981d462104d035611f96"
     },
     {
      "name": "main.js",
@@ -635,6 +680,11 @@
    "width": 400,
    "height": 520,
    "store": {
+    "category": "Games",
+    "tags": [
+     "puzzle",
+     "card"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 58560,
@@ -654,14 +704,14 @@
     ]
    },
    "path": "apps/memory",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 8503,
+   "size": 8552,
    "files": [
     {
      "name": "app.json",
-     "size": 659,
-     "sha256": "6738e7734d572a60e7fb612bff9020b219b13320a8d6d3b43ee2074dd2d839fe"
+     "size": 708,
+     "sha256": "df4342ccf7b934e26a75110a6c2c1beb4419ad29d16fe30ae1e51e05fe3b0f43"
     },
     {
      "name": "main.js",
@@ -692,6 +742,10 @@
    "width": 560,
    "height": 640,
    "store": {
+    "category": "Games",
+    "tags": [
+     "puzzle"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 18768,
@@ -711,14 +765,14 @@
     ]
    },
    "path": "apps/nonogram",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 23394,
+   "size": 23435,
    "files": [
     {
      "name": "app.json",
-     "size": 690,
-     "sha256": "03d82a95e0e0d251a29f97c6107f7eca44dc012cbfaba448047c6213600a4170"
+     "size": 731,
+     "sha256": "35c9cedc12cfb331b40daeeabd5946e0427b3b81abc46d6a760c7c5055c7010a"
     },
     {
      "name": "main.js",
@@ -749,6 +803,10 @@
    "width": 900,
    "height": 620,
    "store": {
+    "category": "Media",
+    "tags": [
+     "music"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 34398,
@@ -768,14 +826,14 @@
     ]
    },
    "path": "apps/piano",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 41960,
+   "size": 42000,
    "files": [
     {
      "name": "app.json",
-     "size": 759,
-     "sha256": "cb22b784b52d841819b444261908c7ffb6c824677fb4518562105e3241bd5c4f"
+     "size": 799,
+     "sha256": "ce8bbc751629027125af5074d1d9533b318da07c0ba174906d700e4b58b8a817"
     },
     {
      "name": "main.js",
@@ -812,6 +870,10 @@
    "height": 580,
    "single": true,
    "store": {
+    "category": "Media",
+    "tags": [
+     "music"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 57490,
@@ -831,14 +893,14 @@
     ]
    },
    "path": "apps/radio",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 28534,
+   "size": 28574,
    "files": [
     {
      "name": "app.json",
-     "size": 737,
-     "sha256": "a18f3aad4f47d1126c4762519d7d5ee4ff0b25cb5544ec827ecf145df9ec4333"
+     "size": 777,
+     "sha256": "245ad5389ce5a9ec27b3d3036bfc3224f84906587adaef40d48aec72f0cc7c2a"
     },
     {
      "name": "main.js",
@@ -869,6 +931,11 @@
    "width": 520,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board",
+     "strategy"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 54136,
@@ -888,14 +955,14 @@
     ]
    },
    "path": "apps/reversi",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 17994,
+   "size": 18046,
    "files": [
     {
      "name": "app.json",
-     "size": 707,
-     "sha256": "1ce4431987ed626415660fee72eb41e999e91593e1650bab5fc7acd990116be8"
+     "size": 759,
+     "sha256": "4be54684a03b9daac0d7f82fb0f34349b55d5494913afe411608f7e83ff66dc2"
     },
     {
      "name": "main.js",
@@ -926,6 +993,11 @@
    "width": 480,
    "height": 640,
    "store": {
+    "category": "Games",
+    "tags": [
+     "board",
+     "strategy"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 42400,
@@ -953,14 +1025,14 @@
     ]
    },
    "path": "apps/salpakan",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 33136,
+   "size": 33188,
    "files": [
     {
      "name": "app.json",
-     "size": 821,
-     "sha256": "76317306726c73c7af835f4d8da02815389cdfa4b415514bf2caa9db1aeabc1d"
+     "size": 873,
+     "sha256": "f95902eb918b7db484d64252ab3ae0afaf4ceff26e6d590d3bbccbdc351f0634"
     },
     {
      "name": "main.js",
@@ -991,6 +1063,10 @@
    "width": 400,
    "height": 500,
    "store": {
+    "category": "Games",
+    "tags": [
+     "arcade"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 19212,
@@ -1010,14 +1086,14 @@
     ]
    },
    "path": "apps/snake",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 8148,
+   "size": 8189,
    "files": [
     {
      "name": "app.json",
-     "size": 664,
-     "sha256": "821b747d11078420d81c320947c4ba56b869afc0c33c65229aa433a16fe3e7d3"
+     "size": 705,
+     "sha256": "6055042641b00ae9b2e8d1fcf92408f764244c200669d55151a0c886fa73d448"
     },
     {
      "name": "main.js",
@@ -1048,6 +1124,10 @@
    "width": 420,
    "height": 600,
    "store": {
+    "category": "Games",
+    "tags": [
+     "puzzle"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 18570,
@@ -1075,14 +1155,14 @@
     ]
    },
    "path": "apps/sudoku",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 15563,
+   "size": 15604,
    "files": [
     {
      "name": "app.json",
-     "size": 735,
-     "sha256": "634abe69143c2321ab30007daa9230ed6fe4a3716350dc25d7c95137fcd09873"
+     "size": 776,
+     "sha256": "7a5fdec2cff9205b1d4d80725dd5b2eea8051dae9afbb1ac1c411eb6a153a151"
     },
     {
      "name": "main.js",
@@ -1113,6 +1193,11 @@
    "width": 960,
    "height": 640,
    "store": {
+    "category": "Work",
+    "tags": [
+     "diagrams",
+     "drawing"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 28496,
@@ -1132,14 +1217,14 @@
     ]
    },
    "path": "apps/whiteboard",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 81019,
+   "size": 81072,
    "files": [
     {
      "name": "app.json",
-     "size": 883,
-     "sha256": "7c0a7e0397f85dc7e605e40d7ff5a92ca320a61b8c71e03251056e722c6c23c5"
+     "size": 936,
+     "sha256": "ffdeee55804edf37ef215cda0e9d7c59cfaa30fcc3dc879f270a8c4582230589"
     },
     {
      "name": "main.js",
@@ -1176,6 +1261,10 @@
    "width": 780,
    "height": 580,
    "store": {
+    "category": "Web",
+    "tags": [
+     "reading"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 45996,
@@ -1195,14 +1284,14 @@
     ]
    },
    "path": "apps/wiki",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 34805,
+   "size": 34845,
    "files": [
     {
      "name": "app.json",
-     "size": 764,
-     "sha256": "77cb4a7d9d5c07dc7cb00942bf00489b2a320e0f702b874e0f28b0d826b59d0c"
+     "size": 804,
+     "sha256": "a610dd8dedccf9d304ec4def0eae18b723d44b7a4e1285c2fa22b00d23593091"
     },
     {
      "name": "main.js",
@@ -1233,6 +1322,10 @@
    "width": 640,
    "height": 580,
    "store": {
+    "category": "Games",
+    "tags": [
+     "word"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 22652,
@@ -1252,14 +1345,14 @@
     ]
    },
    "path": "apps/worddice",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 23249,
+   "size": 23288,
    "files": [
     {
      "name": "app.json",
-     "size": 676,
-     "sha256": "f332723f9568725e953456dba0e212ae04901fa6341c9e9226900ecaba95caee"
+     "size": 715,
+     "sha256": "90e98398e4ac9fe57ef954b7b903bbc16e38d98eb838e5071471bfa4c5e8f6ad"
     },
     {
      "name": "main.js",
@@ -1290,6 +1383,11 @@
    "width": 420,
    "height": 640,
    "store": {
+    "category": "Games",
+    "tags": [
+     "word",
+     "puzzle"
+    ],
     "cover": {
      "name": "store/cover.webp",
      "size": 29136,
@@ -1309,14 +1407,14 @@
     ]
    },
    "path": "apps/wordguess",
-   "commit": "daf677f6a43b9c07bcd0ccbc08a9eccbe5e80208",
+   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
    "updated": "2026-10-25",
-   "size": 32265,
+   "size": 32314,
    "files": [
     {
      "name": "app.json",
-     "size": 729,
-     "sha256": "404fcf94c52fb2bfce490893d0e4653f3e6dd954c41e80142b463f6764733b18"
+     "size": 778,
+     "sha256": "d420c9a7cb891f500df2a6746cbb6cf666c4e0495eceecbbbecac6e3fb84c150"
     },
     {
      "name": "main.js",

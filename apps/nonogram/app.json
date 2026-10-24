@@ -13,7 +13,7 @@
   "minWidth": 340,
   "minHeight": 480,
   "keywords": "game nonogram paint by numbers logic puzzle picture",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A 10 × 10 nonogram with its row and column clues"}]},
+  "store": {"category": "Games", "tags": ["puzzle"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A 10 × 10 nonogram with its row and column clues"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

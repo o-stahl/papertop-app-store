@@ -13,7 +13,7 @@
   "minWidth": 300,
   "minHeight": 440,
   "keywords": "game bricks brick breaker paddle ball",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The ball in play against a wall of bricks"}]},
+  "store": {"category": "Games", "tags": ["arcade"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The ball in play against a wall of bricks"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

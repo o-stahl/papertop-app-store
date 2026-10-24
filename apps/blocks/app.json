@@ -13,7 +13,7 @@
   "minWidth": 360,
   "minHeight": 480,
   "keywords": "game falling blocks puzzle",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Pieces stacking up, with the next piece, hold and the ghost of where it lands"}]},
+  "store": {"category": "Games", "tags": ["arcade", "puzzle"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Pieces stacking up, with the next piece, hold and the ghost of where it lands"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

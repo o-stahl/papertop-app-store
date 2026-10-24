@@ -13,7 +13,7 @@
   "minWidth": 340,
   "minHeight": 440,
   "keywords": "game four in a row line board computer",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Four in a Row against the computer, discs stacking up"}]},
+  "store": {"category": "Games", "tags": ["board"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Four in a Row against the computer, discs stacking up"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

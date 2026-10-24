@@ -15,7 +15,7 @@
   "keywords": "whiteboard canvas sticky notes diagram mind map flowchart sketch draw brainstorm board connector",
   "opens": {"ext": ["board"], "mime": ["application/x-papertop-board"], "priority": 8},
   "requires": ["office"],
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A flowchart on the board, with shapes, notes and connectors"}]},
+  "store": {"category": "Work", "tags": ["diagrams", "drawing"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A flowchart on the board, with shapes, notes and connectors"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

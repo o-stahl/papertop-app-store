@@ -14,7 +14,7 @@
   "minHeight": 480,
   "keywords": "game chess board computer strategy",
   "requires": ["board"],
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A game against the computer, a few moves in, with the last move marked"}, {"file": "store/2.webp", "alt": "A piece selected, with the squares it can move to marked"}]},
+  "store": {"category": "Games", "tags": ["board", "strategy"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A game against the computer, a few moves in, with the last move marked"}, {"file": "store/2.webp", "alt": "A piece selected, with the squares it can move to marked"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

@@ -13,7 +13,7 @@
   "minWidth": 340,
   "minHeight": 440,
   "keywords": "game mahjong solitaire tiles pairs puzzle",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A Turtle layout of mahjong tiles, ready to clear"}, {"file": "store/2.webp", "alt": "Pairs of free tiles cleared from the layout, with the pair count going down"}]},
+  "store": {"category": "Games", "tags": ["puzzle"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A Turtle layout of mahjong tiles, ready to clear"}, {"file": "store/2.webp", "alt": "Pairs of free tiles cleared from the layout, with the pair count going down"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

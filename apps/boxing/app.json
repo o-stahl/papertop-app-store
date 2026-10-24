@@ -14,7 +14,7 @@
   "minHeight": 440,
   "fullscreen": "landscape",
   "keywords": "game boxing boxer fight punch knockout arcade retro",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The first opponent’s card before the bout"}, {"file": "store/2.webp", "alt": "In the ring, seen from behind your boxer"}]},
+  "store": {"category": "Games", "tags": ["arcade", "sports"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The first opponent’s card before the bout"}, {"file": "store/2.webp", "alt": "In the ring, seen from behind your boxer"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

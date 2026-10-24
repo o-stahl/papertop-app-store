@@ -26,6 +26,10 @@ const FILE_MAX = 2 * 1024 * 1024, APP_MAX = 5 * 1024 * 1024;
 // The Store's pictures: WebP, PNG or JPEG. The cover is 1200 × 600; screenshots up to 1600 px on the long side.
 const COVER = { width: 1200, height: 600, max: 300 * 1024 }, SHOT = { side: 1600, max: 500 * 1024, count: 5 };
 const PICTURES = new Set(['.webp', '.png', '.jpg', '.jpeg']);
+// Where the Store lists an app (app.json `store.category`, the same set as papertop.app's app pages) and
+// the words it can be filtered by (`store.tags`, up to three). A new tag is added here, in a pull request.
+const CATEGORIES = ['Games', 'Work', 'Media', 'Web', 'Making', 'AI'];
+const TAGS = ['board', 'card', 'puzzle', 'word', 'arcade', 'strategy', 'sports', 'study', 'music', 'drawing', 'diagrams', 'reading', 'writing'];
 // Papertop's libraries that work in an app's frame (the others are written for the page).
 const LIBRARIES = new Set(['board', 'office']);
 const TYPES = new Set(['.js', '.css', '.json', '.md', '.txt', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.gif', '.mp3', '.ogg', '.wav', '.m4a', '.woff2']);
@@ -74,10 +78,18 @@ function imageSize(buf) {
   }
   return null;
 }
-// app.json `store` ({ cover, screenshots: [{ file, alt }] }) checked against the store/ folder: the
-// catalog's `store`, each picture with its size, dimensions and SHA-256.
+// app.json `store` ({ category, tags, cover, screenshots: [{ file, alt }] }) checked, the pictures against
+// the store/ folder: the catalog's `store`, each picture with its size, dimensions and SHA-256.
 function storePictures(id, dir, m, list) {
   const st = m.store || {}, out = {}, used = new Set();
+  if (!CATEGORIES.includes(st.category)) fail(id, `store.category: one of ${CATEGORIES.join(', ')}`);
+  else out.category = st.category;
+  const tags = st.tags ?? [];
+  if (!Array.isArray(tags) || tags.length > 3 || new Set(tags).size !== tags.length) fail(id, 'store.tags: a list of up to three different tags');
+  else {
+    for (const t of tags) if (!TAGS.includes(t)) fail(id, `store.tags: “${t}” isn’t one of ${TAGS.join(', ')} (propose a new one in a pull request)`);
+    if (tags.length) out.tags = tags;
+  }
   const picture = (file, what) => {
     if (typeof file !== 'string' || !file.startsWith('store/')) { fail(id, `${what}: a file in store/, like store/1.webp`); return null; }
     const f = list.find((x) => x.name === file);
@@ -169,7 +181,15 @@ if (existsSync(join(ROOT, 'catalog.json'))) {
   for (const a of apps) {
     const old = before.find((b) => b.id === a.id);
     if (!old) continue;
-    const same = JSON.stringify(old.files.map((f) => [f.name, f.sha256])) === JSON.stringify(a.files.map((f) => [f.name, f.sha256]));
+    // app.json's `store` (category, tags, pictures) is the Store's, not the app's: a change to it alone
+    // doesn't need a new version. The app.json the catalog had is read from git at its commit.
+    const withoutStore = (text) => { try { const j = JSON.parse(text); delete j.store; return JSON.stringify(j); } catch { return text; } };
+    const appJson = (f) => {
+      if (f.name !== 'app.json') return [f.name, f.sha256];
+      if (f === a.files.find((x) => x.name === 'app.json')) return [f.name, withoutStore(readFileSync(join(APPS, a.id, 'app.json'), 'utf8'))];
+      try { return [f.name, withoutStore(git('show', `${old.commit}:${old.path}/app.json`))]; } catch { return [f.name, f.sha256]; }
+    };
+    const same = JSON.stringify(old.files.map(appJson)) === JSON.stringify(a.files.map(appJson));
     const cmp = (x, y) => { const p = x.split('.').map(Number), q = y.split('.').map(Number); for (let i = 0; i < 3; i++) if (p[i] !== q[i]) return p[i] - q[i]; return 0; };
     if (!same && version.test(a.version) && version.test(old.version) && cmp(a.version, old.version) <= 0) fail(a.id, `its files changed, so its version must be higher than ${old.version}`);
   }

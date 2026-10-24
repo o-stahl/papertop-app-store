@@ -64,6 +64,8 @@ your app, like `wk-` in Wiki.
   "keywords": "tide sea coast",
   "permissions": { "network": ["api.example.com"] },
   "store": {
+    "category": "Web",
+    "tags": ["reading"],
     "cover": "store/cover.webp",
     "screenshots": [{ "file": "store/1.webp", "alt": "This week's tides at Brighton, with today's chart open" }]
   },
@@ -90,17 +92,24 @@ your app, like `wk-` in Wiki.
   `office`).
 - `opens`: file types the app opens (`{ "ext": ["board"], "priority": 8 }`). `data`: folders that hold
   the app's files besides its own data folder, like Flashcards' `~/Documents/Flashcards`.
-- `store`: the pictures the Store shows. See below.
+- `store`: where the Store lists the app, and the pictures it shows. See below.
 - Not allowed: `"runtime": "native"` (full access) and widgets.
 
 Files: `.js .css .json .md .txt .svg .png .jpg .jpeg .webp .gif .mp3 .ogg .wav .m4a .woff2`, no hidden
 files or links, 2 MB each and 5 MB in all. Code is loaded only from the app's own files or from jsDelivr
 and cdnjs; data only from jsDelivr and the hosts in `permissions.network`.
 
-## 3. Pictures for the Store
+## 3. In the Store: category, tags and pictures
 
-Put them in a `store/` folder in the app and list them in `app.json`'s `store`. They're shown in the
-Store but not installed with the app.
+- `category` (required): one of `Games`, `Work`, `Media`, `Web`, `Making`, `AI`, the same groups as the
+  app pages on papertop.app. The Store has a filter for each.
+- `tags` (up to 3): what kind of app it is within its category, from this list: `board`, `card`,
+  `puzzle`, `word`, `arcade`, `strategy`, `sports`, `study`, `music`, `drawing`, `diagrams`, `reading`,
+  `writing`. If none fits, propose a new one in your pull request (it's added in
+  `tools/build-catalog.mjs`).
+
+Pictures go in a `store/` folder in the app, listed in `app.json`'s `store`. They're shown in the Store
+but not installed with the app.
 
 - `cover` (optional): 1200 × 600, at most 300 KB. It's the picture on the app's card and at the top of
   its page. Without one, the card shows the app's tile colours and icon.
@@ -109,8 +118,10 @@ Store but not installed with the app.
 - WebP, PNG or JPEG. WebP keeps them small.
 
 Show the app as it really looks, in use. Screenshots of web content (articles, station logos) should
-only show what you're allowed to publish. Changing a picture doesn't need a new `version`, but a change
-to `app.json` does.
+only show what you're allowed to publish.
+
+Changing anything in `store` (category, tags or pictures) doesn't need a new `version`: it changes the
+Store's listing, not the app. Any other change to the app's files does.
 
 ## 4. Send it
 

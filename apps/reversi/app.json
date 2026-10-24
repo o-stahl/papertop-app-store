@@ -14,7 +14,7 @@
   "minHeight": 460,
   "keywords": "game board discs flip computer",
   "requires": ["board"],
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Reversi mid-game, with your legal moves marked"}]},
+  "store": {"category": "Games", "tags": ["board", "strategy"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Reversi mid-game, with your legal moves marked"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

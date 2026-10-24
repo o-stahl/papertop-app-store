@@ -13,7 +13,7 @@
   "minWidth": 330,
   "minHeight": 540,
   "keywords": "game word guess five letters daily puzzle",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Three guesses in, with the letters marked in place, elsewhere or not in the word"}]},
+  "store": {"category": "Games", "tags": ["word", "puzzle"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Three guesses in, with the letters marked in place, elsewhere or not in the word"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

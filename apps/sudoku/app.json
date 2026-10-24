@@ -13,7 +13,7 @@
   "minWidth": 330,
   "minHeight": 520,
   "keywords": "game puzzle numbers logic",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A new Sudoku puzzle with the number pad"}, {"file": "store/2.webp", "alt": "Pencil notes in some of the empty cells"}]},
+  "store": {"category": "Games", "tags": ["puzzle"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A new Sudoku puzzle with the number pad"}, {"file": "store/2.webp", "alt": "Pencil notes in some of the empty cells"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

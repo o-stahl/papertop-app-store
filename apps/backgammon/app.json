@@ -13,7 +13,7 @@
   "minWidth": 340,
   "minHeight": 480,
   "keywords": "game board dice checkers race computer tavla",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The board at the start of a game, with the opening roll"}, {"file": "store/2.webp", "alt": "A game in progress against the computer, with checkers hit to the bar"}]},
+  "store": {"category": "Games", "tags": ["board", "strategy"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The board at the start of a game, with the opening roll"}, {"file": "store/2.webp", "alt": "A game in progress against the computer, with checkers hit to the bar"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

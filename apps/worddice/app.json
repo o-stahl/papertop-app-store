@@ -13,7 +13,7 @@
   "minWidth": 340,
   "minHeight": 500,
   "keywords": "game word letters dice find grid",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A 4 × 4 grid of letter dice with the clock running"}]},
+  "store": {"category": "Games", "tags": ["word"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A 4 × 4 grid of letter dice with the clock running"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

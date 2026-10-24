@@ -17,7 +17,7 @@
   "data": ["~/Documents/Flashcards"],
   "opens": {"ext": ["deck"], "mime": ["application/x-papertop-flashcards"], "priority": 10},
   "permissions": {"folders": ["~/Documents/Flashcards:write"]},
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The deck list with new, learning and due counts"}, {"file": "store/2.webp", "alt": "A card turned over, with the grades Again, Hard, Good and Easy"}]},
+  "store": {"category": "Work", "tags": ["study"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The deck list with new, learning and due counts"}, {"file": "store/2.webp", "alt": "A card turned over, with the grades Again, Hard, Good and Easy"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

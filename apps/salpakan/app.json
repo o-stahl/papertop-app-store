@@ -13,7 +13,7 @@
   "minWidth": 360,
   "minHeight": 540,
   "keywords": "game generals board strategy army ranks hidden computer filipino",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Arranging your hidden army before the game starts"}, {"file": "store/2.webp", "alt": "A game in progress: your ranks shown, the computer’s hidden"}]},
+  "store": {"category": "Games", "tags": ["board", "strategy"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Arranging your hidden army before the game starts"}, {"file": "store/2.webp", "alt": "A game in progress: your ranks shown, the computer’s hidden"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

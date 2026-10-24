@@ -13,7 +13,7 @@
   "minWidth": 330,
   "minHeight": 520,
   "keywords": "game word guess letters categories",
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A word half guessed, with the used letters marked"}]},
+  "store": {"category": "Games", "tags": ["word"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A word half guessed, with the used letters marked"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

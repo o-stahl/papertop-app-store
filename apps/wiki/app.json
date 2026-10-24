@@ -14,7 +14,7 @@
   "minHeight": 320,
   "keywords": "wikipedia encyclopedia read search",
   "permissions": {"network": ["en.wikipedia.org", "*.wikimedia.org"]},
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The Bicycle article, with its infobox photo and links to follow"}]},
+  "store": {"category": "Web", "tags": ["reading"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The Bicycle article, with its infobox photo and links to follow"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

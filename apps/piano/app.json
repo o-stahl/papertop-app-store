@@ -14,7 +14,7 @@
   "minHeight": 420,
   "keywords": "music synth audio daw piano roll record tracks beat",
   "opens": {"ext": ["tune"], "priority": 10},
-  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A song in the piano roll, with drums, keys, lead and bass tracks"}]},
+  "store": {"category": "Media", "tags": ["music"], "cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A song in the piano roll, with drums, keys, lead and bass tracks"}]},
   "scripts": ["main.js"],
   "styles": ["style.css"]
 }

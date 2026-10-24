@@ -1,0 +1,17 @@
+/* Checkers: the board look (.bd-*) comes from the board library (System/Library/board.css). Discs match Four in a Row: you pink, the computer hatched blue. */
+.ckr .ckr-stat { flex: none; }
+.ckr-stat.you small::before, .ckr-stat.cpu small::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 4px; border-radius: 50%; border: 1.5px solid var(--tile-edge); vertical-align: -1px; }
+.ckr-stat.you small::before { background: #F4B8D8; }
+.ckr-stat.cpu small::before { background: repeating-linear-gradient(45deg, var(--tile-edge) 0 1px, transparent 1px 3px), #BFE0FF; }
+@container bdbody (max-width: 520px) { .ckr .ckr-stat { display: none; } }
+@container bdbody (min-width: 521px) { .ckr .ckr-count { display: none; } }
+.ckr-pc { width: 76%; height: 76%; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--tile-edge); box-shadow: 0 3px 0 var(--tile-edge); margin-top: -3px; box-sizing: border-box; }
+.ckr-pc::before { content: ''; position: absolute; inset: 17%; border-radius: 50%; border: 1.5px dashed rgba(28, 26, 23, 0.5); }
+.ckr-pc.you { background: #F4B8D8; }
+.ckr-pc.cpu { background: repeating-linear-gradient(45deg, var(--tile-edge) 0 1.2px, transparent 1.2px 5px), #BFE0FF; }
+.ckr-crown { position: relative; display: grid; place-items: center; width: 56%; height: 56%; border-radius: 50%; border: 1.5px solid var(--tile-edge); background: #FFD23F; }
+.ckr-pc.king::before { display: none; }
+.ckr-crown .ph-duotone { font-size: clamp(11px, 3.4cqmin, 22px); color: #1C1A17; }
+:root .ckr-crown .ph-duotone:before { color: #FFFFFF; opacity: 1; }
+.bd-sq.must .ckr-pc { box-shadow: 0 3px 0 var(--tile-edge), 0 0 0 3px var(--accent-line); }
+.ckr-ghost > .ckr-pc { width: 100%; height: 100%; margin: 0; opacity: 1; }

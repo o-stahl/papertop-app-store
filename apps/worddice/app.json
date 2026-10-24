@@ -1,0 +1,19 @@
+{
+  "id": "worddice",
+  "name": "Word Dice",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Shake a 4 × 4 or 5 × 5 grid of letter dice and find words in chains of touching dice within three minutes, then see every word you missed.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "dice-four",
+  "tile": ["#FFE3A3", "#FFC24D"],
+  "width": 640,
+  "height": 580,
+  "minWidth": 340,
+  "minHeight": 500,
+  "keywords": "game word letters dice find grid",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A 4 × 4 grid of letter dice with the clock running"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

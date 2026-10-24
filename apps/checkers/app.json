@@ -1,0 +1,20 @@
+{
+  "id": "checkers",
+  "name": "Checkers",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Play checkers, also known as English draughts, against the computer on three levels. Forced captures, multi-jumps, crowned kings and take-back of your moves.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "checkerboard",
+  "tile": ["#FFCFC4", "#F2917E"],
+  "width": 540,
+  "height": 600,
+  "minWidth": 340,
+  "minHeight": 460,
+  "keywords": "game draughts board computer",
+  "requires": ["board"],
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Checkers against the computer, a few moves in"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

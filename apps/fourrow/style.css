@@ -1,0 +1,23 @@
+/* ---------- Four in a Row ---------- */
+.win-body.c4 { display: flex; flex-direction: column; overflow: hidden; }
+.c4-hud { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; }
+.c4-stage { flex: 1; min-height: 0; display: grid; place-items: center; padding: 0 12px 12px; container-type: size; }
+.c4-grid { --gap: 6px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: repeat(6, minmax(0, 1fr)); gap: var(--gap); padding: 8px;
+  width: min(100cqw, 100cqh * 7 / 6); aspect-ratio: 7 / 6; box-sizing: border-box; border: 1.5px solid var(--line); border-radius: 14px; background: var(--accent); box-shadow: 2px 2px 0 var(--tile-edge); overflow: hidden; }
+.c4-slot { position: relative; padding: 0; border: 1.5px solid var(--tile-edge); border-radius: 50%; background: var(--card); cursor: pointer; }
+.c4-grid.locked .c4-slot { cursor: default; }
+/* the column under the pointer shows where a disc would go */
+.c4-grid:not(.locked)[data-hover='0'] .c4-slot[data-c='0'], .c4-grid:not(.locked)[data-hover='1'] .c4-slot[data-c='1'], .c4-grid:not(.locked)[data-hover='2'] .c4-slot[data-c='2'],
+.c4-grid:not(.locked)[data-hover='3'] .c4-slot[data-c='3'], .c4-grid:not(.locked)[data-hover='4'] .c4-slot[data-c='4'], .c4-grid:not(.locked)[data-hover='5'] .c4-slot[data-c='5'],
+.c4-grid:not(.locked)[data-hover='6'] .c4-slot[data-c='6'] { border-style: dashed; }
+.c4-slot[data-v]:not([data-v=''])::after { content: ''; position: absolute; inset: -1.5px; border-radius: 50%; border: 1.5px solid var(--tile-edge); }
+.c4-slot[data-v='1']::after, .c4-key.you { background: #F4B8D8; }
+.c4-slot[data-v='2']::after { background: repeating-linear-gradient(45deg, var(--tile-edge) 0 1.2px, transparent 1.2px 5px), #BFE0FF; }
+.c4-slot.drop::after { animation: c4-drop 0.32s cubic-bezier(0.4, 0, 1, 1); }
+@keyframes c4-drop { from { transform: translateY(calc(var(--fall) * -112%)); } }
+.c4-slot.win::after { box-shadow: 0 0 0 3px var(--tile-edge); }
+.c4-status { font-size: 15px; }
+.c4-key { display: inline-block; width: 11px; height: 11px; margin: 0 4px -1px 0; border-radius: 50%; border: 1.5px solid var(--tile-edge); }
+.c4-key.cpu { background: repeating-linear-gradient(45deg, var(--tile-edge) 0 1px, transparent 1px 3.5px), #BFE0FF; }
+
+.c4-tools { display: flex; gap: 6px; }

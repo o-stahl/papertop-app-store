@@ -1,0 +1,27 @@
+name: A problem with an app
+description: Something in a Store app doesn't work.
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Its name, or its folder under apps/.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The app's version (in the Store) and Papertop's (About Papertop).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device

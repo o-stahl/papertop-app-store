@@ -1,0 +1,25 @@
+/* ---------- Sudoku ---------- */
+.win-body.sdk { display: flex; flex-direction: column; overflow: hidden; }
+.sdk-hud { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; }
+.sdk-clock { font: 700 16px var(--mono); }
+.sdk-tools { display: flex; gap: 6px; }
+.sdk-tools .btn.on { background: var(--sys-sel); border-color: var(--accent-line); color: var(--accent-line); }
+.sdk-stage { flex: 1; min-height: 0; display: grid; place-items: center; padding: 0 12px; container-type: size; }
+.sdk-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: repeat(9, minmax(0, 1fr)); width: min(100cqw, 100cqh); aspect-ratio: 1; border: 2.5px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); }
+.sdk-cell { position: relative; padding: 0; border: 0; border-right: 1px solid var(--dash, var(--line)); border-bottom: 1px solid var(--dash, var(--line)); background: none;
+  font: 600 min(22px, 5.2cqmin) var(--font); color: var(--accent-line); cursor: pointer; display: grid; place-items: center; }
+.sdk-cell[data-c='2'], .sdk-cell[data-c='5'] { border-right: 1.5px solid var(--line); }
+.sdk-cell[data-r='2'], .sdk-cell[data-r='5'] { border-bottom: 1.5px solid var(--line); }
+.sdk-cell[data-c='8'] { border-right: 0; } .sdk-cell[data-r='8'] { border-bottom: 0; }
+.sdk-cell.given { color: var(--text); font-weight: 800; }
+.sdk-cell.peer { background: var(--hover); }
+.sdk-cell.same { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.sdk-cell.sel { background: var(--sys-sel); box-shadow: inset 0 0 0 2px var(--accent-line); }
+.sdk-cell.clash { color: #C7322B; background: repeating-linear-gradient(45deg, rgba(199, 50, 43, 0.18) 0 1px, transparent 1px 5px); }
+.sdk-notes { position: absolute; inset: 2px; display: grid; grid-template-columns: repeat(3, 1fr); font: 600 min(9px, 2.2cqmin) var(--mono); color: var(--muted); }
+.sdk-notes i { font-style: normal; display: grid; place-items: center; }
+.sdk-grid.solved .sdk-cell { color: var(--text); background: color-mix(in srgb, var(--accent) 14%, transparent); cursor: default; }
+.sdk-pad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; padding: 10px 12px; }
+.sdk-pad .btn { padding: 8px 0; font: 700 16px var(--font); justify-content: center; }
+.sdk-pad .btn.used { opacity: 0.4; }
+.sdk-best { margin-left: auto; }

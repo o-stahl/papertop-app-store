@@ -1,0 +1,21 @@
+{
+  "id": "whiteboard",
+  "name": "Whiteboard",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Draw flowcharts, diagrams and mind maps on an endless canvas with shapes, sticky notes and connectors. Save .board files and export PNG or SVG images.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "chalkboard-simple",
+  "tile": ["#D5DDEA", "#98AACB"],
+  "width": 960,
+  "height": 640,
+  "minWidth": 360,
+  "minHeight": 360,
+  "keywords": "whiteboard canvas sticky notes diagram mind map flowchart sketch draw brainstorm board connector",
+  "opens": {"ext": ["board"], "mime": ["application/x-papertop-board"], "priority": 8},
+  "requires": ["office"],
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A flowchart on the board, with shapes, notes and connectors"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

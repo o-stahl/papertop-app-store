@@ -1,0 +1,27 @@
+/* ---------- Memory ---------- */
+.win-body.mem { display: flex; flex-direction: column; overflow: hidden; }
+.mem-hud { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; font-weight: 600; }
+.mem-hud .muted { font-family: var(--mono); }
+.mem-stage { flex: 1; min-height: 0; display: grid; place-items: center; padding: 0 12px 12px; container-type: size; }
+.mem-grid { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-template-rows: repeat(var(--cols), minmax(0, 1fr)); gap: 8px; width: min(100cqw, 100cqh); aspect-ratio: 1; }
+.mem-card { position: relative; padding: 0; border: 0; background: none; cursor: pointer; perspective: 600px; }
+.mem-inner { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.28s ease; }
+.mem-card.up .mem-inner { transform: rotateY(180deg); }
+.mem-back, .mem-face { position: absolute; inset: 0; display: grid; place-items: center; backface-visibility: hidden; border: 1.5px solid var(--tile-edge); border-radius: 10px; box-shadow: 2px 2px 0 var(--tile-edge); }
+/* the back: cross-hatched, "not a surface" until it is turned */
+.mem-back { background: repeating-linear-gradient(45deg, var(--hatch) 0 1px, transparent 1px 7px), repeating-linear-gradient(-45deg, var(--hatch) 0 1px, transparent 1px 7px), var(--card); }
+.mem-card:hover:not(.up) .mem-back { border-color: var(--accent-line); }
+.mem-face { transform: rotateY(180deg); background: var(--hue); }
+/* The face glyph is the desktop icon's: 46px with the thin outline (≈1.5px, like every other line).
+   When cards are too small for that, the regular icon at 26px keeps the same line weight. */
+.mem-face { container-type: size; }
+.mem-face .papertop-glyph { font-size: 46px; color: var(--tile-ink); }
+:root .mem-face .ph-duotone:before { color: #FFFFFF; opacity: 1; }
+@container (max-width: 66px) {
+  .mem-face .papertop-glyph { font-size: 26px; }
+  .mem-face .papertop-glyph > .ph-thin { display: none; }
+  .mem-face .papertop-glyph > .ph-duotone::after { display: inline; }
+}
+.mem-card.done .mem-face { box-shadow: none; transform: rotateY(180deg) translate(-2px, 2px); }
+.mem-card.done { cursor: default; }
+.mem-best { margin-left: auto; }

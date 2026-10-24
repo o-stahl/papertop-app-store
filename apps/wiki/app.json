@@ -1,0 +1,20 @@
+{
+  "id": "wiki",
+  "name": "Wiki",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Read English Wikipedia in a clean window: search with suggestions, section contents, back and forward, plus the featured article and picture of the day.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "book-open",
+  "tile": ["#E8DCC8", "#C9B38F"],
+  "width": 780,
+  "height": 580,
+  "minWidth": 380,
+  "minHeight": 320,
+  "keywords": "wikipedia encyclopedia read search",
+  "permissions": {"network": ["en.wikipedia.org", "*.wikimedia.org"]},
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The Bicycle article, with its infobox photo and links to follow"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

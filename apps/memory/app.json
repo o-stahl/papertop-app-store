@@ -1,0 +1,19 @@
+{
+  "id": "memory",
+  "name": "Memory",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Turn over two cards at a time and find every matching pair in as few turns as you can. Play a 4 × 4 board with 8 pairs or 6 × 6 with 18.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "cards",
+  "tile": ["#D9CCFF", "#B39DFF"],
+  "width": 400,
+  "height": 520,
+  "minWidth": 320,
+  "minHeight": 440,
+  "keywords": "game cards pairs match concentration",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Two cards turned over in a game of Memory"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

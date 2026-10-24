@@ -1,0 +1,19 @@
+{
+  "id": "salpakan",
+  "name": "Salpakan",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Play Salpakan, the Filipino Game of the Generals, against the computer: 21 pieces of hidden rank per side on a 9 × 8 board, an arbiter and three levels.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "medal-military",
+  "tile": ["#D6E4C3", "#9DBF6E"],
+  "width": 480,
+  "height": 640,
+  "minWidth": 360,
+  "minHeight": 540,
+  "keywords": "game generals board strategy army ranks hidden computer filipino",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Arranging your hidden army before the game starts"}, {"file": "store/2.webp", "alt": "A game in progress: your ranks shown, the computer’s hidden"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

@@ -1,0 +1,18 @@
+# Weekly: download every app's files from jsDelivr, as the Store does, and check them against
+# catalog.json. (The Catalog workflow also runs it before it commits a new catalog.)
+name: Verify downloads
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-cdn.mjs

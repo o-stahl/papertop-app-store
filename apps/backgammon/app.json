@@ -1,0 +1,19 @@
+{
+  "id": "backgammon",
+  "name": "Backgammon",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Backgammon against the computer on easy, normal or hard. Standard hitting and bearing off, gammons and backgammons scored, undo within your turn, and saved games.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "dice-five",
+  "tile": ["#F2D2BD", "#D9936A"],
+  "width": 640,
+  "height": 600,
+  "minWidth": 340,
+  "minHeight": 480,
+  "keywords": "game board dice checkers race computer tavla",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The board at the start of a game, with the opening roll"}, {"file": "store/2.webp", "alt": "A game in progress against the computer, with checkers hit to the bar"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

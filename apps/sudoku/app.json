@@ -1,0 +1,19 @@
+{
+  "id": "sudoku",
+  "name": "Sudoku",
+  "version": "1.2.0",
+  "papertop": "1.15",
+  "description": "Generated Sudoku puzzles at easy, medium and hard, each with exactly one solution. Pencil notes, clash marking, undo, keyboard play and best times.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "grid-nine",
+  "tile": ["#BFE8D4", "#6FD1A6"],
+  "width": 420,
+  "height": 600,
+  "minWidth": 330,
+  "minHeight": 520,
+  "keywords": "game puzzle numbers logic",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A new Sudoku puzzle with the number pad"}, {"file": "store/2.webp", "alt": "Pencil notes in some of the empty cells"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

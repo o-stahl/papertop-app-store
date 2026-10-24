@@ -1,0 +1,19 @@
+{
+  "id": "hangman",
+  "name": "Hangman",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Guess the word a letter at a time before the figure is drawn. Over 400 common words in 11 categories, one hint per word and a running win streak.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "person-simple",
+  "tile": ["#EAD9F7", "#C29BEB"],
+  "width": 520,
+  "height": 600,
+  "minWidth": 330,
+  "minHeight": 520,
+  "keywords": "game word guess letters categories",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A word half guessed, with the used letters marked"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

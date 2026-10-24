@@ -1,0 +1,9 @@
+/* ---------- Bricks ---------- */
+.win-body.bo { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px; overflow: hidden; }
+.bo-hud { width: min(100%, 360px); }
+.bo-hud .game-stat { flex: 1; min-width: 0; }
+.bo-lives strong { letter-spacing: 2px; color: var(--accent-line); }
+.bo-stage { position: relative; width: min(100%, 360px); aspect-ratio: 360 / 440; max-height: calc(100% - 30px); }
+.bo-canvas { width: 100%; height: 100%; display: block; border: 1.5px solid var(--line); border-radius: 12px; box-sizing: border-box; touch-action: none; cursor: none; }
+.bo-overlay { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px; font-weight: 700; border-radius: 12px; pointer-events: none;
+  background: color-mix(in srgb, var(--card) 70%, transparent); }

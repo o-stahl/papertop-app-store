@@ -1,0 +1,72 @@
+/* Guesswork: a 5 × 6 board of paper tiles over an on-screen keyboard. The three marks differ in pattern as
+   well as colour: right place solid green, elsewhere hatched yellow, not in the word dashed and grey. */
+.win-body.wg { display: flex; flex-direction: column; overflow: hidden; container: wgbody / inline-size; }
+.wg-hud { padding: 10px 12px 4px; }
+.wg-new { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+@container wgbody (max-width: 400px) { .wg-new span { display: none; } .wg-new { padding: 4px 8px; } }
+.wg-stage { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 2px 12px 8px; container-type: size; }
+.wg-head { font-size: 13px; color: var(--muted); }
+.wg-title { font-weight: 700; color: var(--text); }
+/* The board: as big as the room allows, keeping its 5:6 shape. */
+.wg-wrap { position: relative; width: min(100cqw, (100cqh - 30px) * 5 / 6, 340px); }
+.wg-board { display: grid; grid-template-rows: repeat(6, 1fr); gap: 6px; aspect-ratio: 5 / 6; }
+.wg-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.wg-tile { --wg-bg: var(--card); --wg-fg: var(--text); --wg-edge: var(--line);
+  display: grid; place-items: center; border: 1.5px dashed var(--dash, var(--line)); border-radius: 8px; background: var(--card); color: var(--text);
+  font: 800 clamp(16px, 7cqmin, 30px)/1 var(--font); text-transform: uppercase; user-select: none; }
+.wg-tile[data-s='tbd'] { border-style: solid; border-color: var(--line); box-shadow: 2px 2px 0 var(--tile-edge); }
+.wg-tile[data-s='s2'], .wg-key[data-s='s2'] { --wg-bg: #9BDB5A; --wg-fg: #1C1A17; --wg-edge: #1C1A17; }
+.wg-tile[data-s='s1'], .wg-key[data-s='s1'] { --wg-bg: repeating-linear-gradient(45deg, rgba(28, 26, 23, 0.32) 0 1.5px, transparent 1.5px 6px), #FFD23F; --wg-fg: #1C1A17; --wg-edge: #1C1A17; }
+.wg-tile[data-s='s0'], .wg-key[data-s='s0'] { --wg-bg: var(--surface-3); --wg-fg: var(--muted); --wg-edge: var(--muted); }
+.wg-tile[data-s^='s'] { border: 1.5px solid var(--wg-edge); background: var(--wg-bg); color: var(--wg-fg); box-shadow: 2px 2px 0 var(--tile-edge); }
+.wg-tile[data-s='s0'] { border-style: dashed; box-shadow: none; }
+/* A marked row turns over tile by tile; the colour changes when the tile is edge-on. */
+.wg-tile.reveal { animation: wg-turn 0.5s ease-in-out both; animation-delay: calc(var(--k) * 260ms); }
+@keyframes wg-turn {
+  0% { transform: rotateX(0); background: var(--card); color: var(--text); border: 1.5px solid var(--line); }
+  49% { transform: rotateX(90deg); background: var(--card); color: var(--text); border: 1.5px solid var(--line); }
+  51% { transform: rotateX(90deg); }
+  100% { transform: rotateX(0); }
+}
+.wg-tile.pop { animation: wg-pop 0.12s ease-out; }
+@keyframes wg-pop { 50% { transform: scale(1.1); } }
+.wg-row.shake { animation: wg-shake 0.35s; }
+@keyframes wg-shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+.wg-row.won .wg-tile { animation: wg-jump 0.5s ease-out both; animation-delay: calc(var(--k) * 90ms); }
+@keyframes wg-jump { 40% { transform: translateY(-12px); } 70% { transform: translateY(2px); } }
+@media (prefers-reduced-motion: reduce) { .wg-tile.reveal, .wg-tile.pop, .wg-row.shake, .wg-row.won .wg-tile { animation: none; } }
+
+.wg-toast { position: absolute; left: 50%; top: 8px; z-index: 4; transform: translate(-50%, -6px); max-width: 92%; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--text); box-shadow: var(--shadow-sm); font-weight: 700; font-size: 13px; text-align: center; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; }
+.wg-toast.on { opacity: 1; transform: translate(-50%, 0); }
+.wg-cover { position: absolute; inset: -4px; z-index: 3; display: grid; place-items: center; padding: 12px; border-radius: 12px; background: color-mix(in srgb, var(--surface) 55%, transparent); }
+.wg-cover[hidden] { display: none; }
+.wg-msg { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.wg-msg-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.wg-msg-row .btn { display: inline-flex; align-items: center; gap: 4px; }
+
+/* The keyboard: keys at least 36px tall, as wide as a row of ten allows. */
+.wg-kb { display: flex; flex-direction: column; gap: 6px; padding: 4px 8px 10px; width: min(100%, 520px); margin: 0 auto; box-sizing: border-box; }
+.wg-kb-row { display: flex; justify-content: center; gap: 5px; }
+.wg-key { --wg-bg: var(--surface); --wg-fg: var(--text); --wg-edge: var(--line);
+  flex: 1 1 0; min-width: 0; max-width: 46px; height: clamp(38px, 6.5vh, 48px); padding: 0; border: 1.5px solid var(--wg-edge); border-radius: 8px; background: var(--wg-bg); color: var(--wg-fg);
+  font: 700 15px var(--font); cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.wg-key.wide { flex: 1.6 1 0; max-width: 72px; font-size: 12px; }
+.wg-key[data-s='s0'] { border-style: dashed; }
+.wg-key:active { transform: translateY(1px); }
+.wg-kb.idle .wg-key { opacity: 0.55; pointer-events: none; }
+.wg-hard { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; }
+.wg-tally { margin-left: auto; font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Statistics sheet */
+.wg-sheet .sheet { width: min(340px, calc(100% - 24px)); display: flex; flex-direction: column; gap: 10px; }
+.wg-sheet p { margin: 0; }
+.wg-nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.wg-nums div { display: flex; flex-direction: column; align-items: center; padding: 6px 2px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); }
+.wg-nums strong { font: 700 18px var(--mono); }
+.wg-nums small, .wg-sub { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); text-align: center; }
+.wg-dist { display: flex; flex-direction: column; gap: 4px; }
+.wg-bar { display: grid; grid-template-columns: 14px 1fr; align-items: center; gap: 6px; font: 600 12px var(--mono); }
+.wg-bar i { display: block; padding: 2px 6px; box-sizing: border-box; border: 1.5px solid var(--line); border-radius: 6px; background: var(--surface-3); font-style: normal; text-align: right; }
+.wg-bar.now i { background: #9BDB5A; color: #1C1A17; }
+.wg-prac { font-size: 12px; }

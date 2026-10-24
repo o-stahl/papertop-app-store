@@ -1,0 +1,41 @@
+# Pull requests: every app in apps/ must pass the catalog's checks. The checks run from main's copy of
+# tools/build-catalog.mjs, so a pull request can't loosen them. The run's summary lists what changed and
+# notes for the reviewer (what an app connects to, which folders it asks for).
+name: Check apps
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: What the pull request changes
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: |
+          git diff --name-only "$BASE"...HEAD > "$RUNNER_TEMP/changed.txt"
+          { echo '### Changed files'; sed 's/^/- /' "$RUNNER_TEMP/changed.txt"; echo; } >> "$GITHUB_STEP_SUMMARY"
+          if grep -qx 'catalog.json' "$RUNNER_TEMP/changed.txt"; then
+            echo "::error::catalog.json is written by the Catalog workflow after a merge. Leave it out of the pull request."
+            exit 1
+          fi
+          if grep -v '^apps/' "$RUNNER_TEMP/changed.txt" | grep -q .; then
+            echo "::warning::This pull request changes files outside apps/ (tools, workflows or docs). Those are reviewed on their own."
+          fi
+      - name: Check the apps
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: |
+          if git cat-file -e "$BASE:tools/build-catalog.mjs" 2>/dev/null; then
+            git show "$BASE:tools/build-catalog.mjs" > "$RUNNER_TEMP/build-catalog.mjs"
+            CATALOG_ROOT="$GITHUB_WORKSPACE" node "$RUNNER_TEMP/build-catalog.mjs" --check
+          else
+            node tools/build-catalog.mjs --check
+          fi

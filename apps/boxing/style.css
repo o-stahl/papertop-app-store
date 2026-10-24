@@ -1,0 +1,53 @@
+/* ---------- Knockout ---------- */
+.win-body.kn { display: flex; flex-direction: column; gap: 8px; padding: 10px; overflow: hidden; }
+.kn-hud { flex: none; }
+.kn-hud .game-stat { flex: 1; min-width: 0; }
+.kn-hud .game-stat strong { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+/* The ring: a 256×240 canvas scaled up without smoothing, letterboxed to fit. */
+.kn-stage { position: relative; flex: 1; min-height: 140px; border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; background: #1B1830; }
+.kn-canvas { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; image-rendering: crisp-edges; touch-action: none; }
+.kn-overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; overflow-y: auto; background: color-mix(in srgb, #1B1830 55%, transparent); }
+.kn-card { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 340px; padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text); box-shadow: var(--shadow-sm); text-align: center; }
+.kn-card p { margin: 0; line-height: 1.4; }
+.kn-card .game-msg { border: 0; box-shadow: none; padding: 0; background: none; }
+.kn-kicker { font: 700 10px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.kn-name { font-size: 20px; font-weight: 800; }
+.kn-taunt { font-style: italic; }
+.kn-tip, .kn-help { font-size: 12px; }
+.kn-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
+/* The pad (touch screens; the keys do it on a computer): dodge and block on the left, punches and the
+   star on the right. Several fingers at once. */
+.kn-pad { flex: none; display: none; justify-content: space-between; align-items: flex-end; gap: 10px; touch-action: none; user-select: none; -webkit-user-select: none; }
+@media (pointer: coarse) { .kn-pad { display: flex; } }
+.kn-cluster { display: grid; grid-template-columns: repeat(3, 52px); gap: 6px; }
+.kn-punches { grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(2, 44px); }
+.kn-punches .kn-star { grid-column: 3; grid-row: 1 / span 2; }
+.kn-key { height: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; padding: 0; border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); font: 800 16px var(--font); box-shadow: 2px 2px 0 var(--line); cursor: pointer; touch-action: none; }
+.kn-key small { font: 600 9px var(--mono); color: var(--muted); margin-top: 2px; }
+.kn-key.down, .kn-key:active { transform: translate(2px, 2px); box-shadow: none; background: var(--app-sel, var(--surface-2)); }
+.kn-star { height: auto; font-size: 22px; background: color-mix(in srgb, #F7E08A 55%, var(--card)); }
+.kn-cluster:first-child .kn-key { height: 94px; }
+@media (max-width: 400px) { .kn-cluster, .kn-punches { grid-template-columns: repeat(3, 46px); } .kn-pad { gap: 6px; } }/* Game full screen (the manifest's fullscreen: landscape): the ring as large as the screen allows, in the
+   middle. Held sideways on a touch screen the dodges and block go to the bottom left and the punches to the
+   bottom right, beside the ring rather than over it on most phones; the numbers and buttons stack at the
+   top left. A card hides the pad. Held upright: the ring sits on top of the pad. */
+.win.immersive .win-body.kn { --L: max(14px, env(safe-area-inset-left, 0px)); --R: max(14px, env(safe-area-inset-right, 0px)); --B: max(12px, env(safe-area-inset-bottom, 0px)); --T: max(8px, env(safe-area-inset-top, 0px)); background: #1B1830; }
+.win.immersive .kn-stage { border: 0; border-radius: 0; }
+@media (orientation: landscape) {
+  .win.immersive .kn-stage { position: absolute; inset: 0; min-height: 0; }
+  .win.immersive .kn-hud { position: absolute; z-index: 2; top: var(--T); left: var(--L); width: 132px; flex-direction: column; align-items: stretch; gap: 5px; }
+  .win.immersive .kn-hud .game-stat { flex: none; padding: 2px 8px; background: color-mix(in srgb, var(--card) 80%, transparent); }
+  .win.immersive .kn-hud .btn { position: absolute; top: 0; left: calc(100% + 6px); }
+  .win.immersive .kn-hud .btn + .btn { top: 40px; }
+  .win.immersive .kn-pad { position: absolute; inset: 0; pointer-events: none; }
+  .win.immersive .kn-cluster { position: absolute; bottom: var(--B); pointer-events: auto; grid-template-columns: repeat(3, 56px); gap: 8px; }
+  .win.immersive .kn-cluster:first-child { left: var(--L); }
+  .win.immersive .kn-punches { right: var(--R); grid-template-rows: repeat(2, 54px); }
+  .win.immersive .kn-key { height: 54px; background: color-mix(in srgb, var(--card) 72%, transparent); }
+  .win.immersive .kn-cluster:first-child .kn-key { height: 116px; }
+  .win.immersive .kn-star { height: auto; background: color-mix(in srgb, #F7E08A 60%, transparent); }
+  .win.immersive .win-body.kn:has(> .kn-stage > .kn-overlay:not([hidden])) > .kn-pad { visibility: hidden; }
+}
+@media (orientation: portrait) {
+  .win.immersive .kn-canvas { object-position: bottom; }
+}

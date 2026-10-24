@@ -1,0 +1,19 @@
+{
+  "id": "snake",
+  "name": "Snake",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Steer the snake to the food on a 20 by 20 grid, grow with every bite and keep clear of your own tail. The edges wrap around. Arrows, WASD or swipes.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "game-controller",
+  "tile": ["#D7F5A8", "#9BDB5A"],
+  "width": 400,
+  "height": 500,
+  "minWidth": 300,
+  "minHeight": 400,
+  "keywords": "game",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A long snake on its 20 by 20 grid, heading for the next food"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

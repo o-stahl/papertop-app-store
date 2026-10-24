@@ -1,0 +1,19 @@
+{
+  "id": "bricks",
+  "name": "Bricks",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Keep the ball up with your paddle and clear the wall. Each level adds a row and more speed, two-hit bricks appear from level 3, and you get three lives.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "wall",
+  "tile": ["#F4B8D8", "#F07FB5"],
+  "width": 400,
+  "height": 560,
+  "minWidth": 300,
+  "minHeight": 440,
+  "keywords": "game bricks brick breaker paddle ball",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The ball in play against a wall of bricks"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

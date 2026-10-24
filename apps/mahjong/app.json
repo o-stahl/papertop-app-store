@@ -1,0 +1,19 @@
+{
+  "id": "mahjong",
+  "name": "Mahjong",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Clear Mahjong solitaire layouts by matching pairs of free tiles. Turtle, Pyramid and Little layouts, solvable deals, hints, undo, shuffle and best times.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "yin-yang",
+  "tile": ["#C7E3DA", "#6FB39C"],
+  "width": 760,
+  "height": 580,
+  "minWidth": 340,
+  "minHeight": 440,
+  "keywords": "game mahjong solitaire tiles pairs puzzle",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A Turtle layout of mahjong tiles, ready to clear"}, {"file": "store/2.webp", "alt": "Pairs of free tiles cleared from the layout, with the pair count going down"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

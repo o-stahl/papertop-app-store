@@ -1,0 +1,19 @@
+{
+  "id": "blocks",
+  "name": "Blocks",
+  "version": "1.2.0",
+  "papertop": "1.15",
+  "description": "A falling-block puzzle with hold, a next-piece preview and a ghost of where each piece lands, on a board 12, 14 or 16 cells wide.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "stack-simple",
+  "tile": ["#C8D4FF", "#8FA4FF"],
+  "width": 460,
+  "height": 580,
+  "minWidth": 360,
+  "minHeight": 480,
+  "keywords": "game falling blocks puzzle",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Pieces stacking up, with the next piece, hold and the ghost of where it lands"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

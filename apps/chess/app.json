@@ -1,0 +1,20 @@
+{
+  "id": "chess",
+  "name": "Chess",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Play chess against a computer engine on easy, normal or hard. Choose White, Black or alternate, with a move list, captured pieces, take-back and saved games.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "horse",
+  "tile": ["#E6DCCB", "#BFA888"],
+  "width": 620,
+  "height": 600,
+  "minWidth": 340,
+  "minHeight": 480,
+  "keywords": "game chess board computer strategy",
+  "requires": ["board"],
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "A game against the computer, a few moves in, with the last move marked"}, {"file": "store/2.webp", "alt": "A piece selected, with the squares it can move to marked"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

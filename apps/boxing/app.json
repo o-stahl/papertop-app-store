@@ -1,0 +1,20 @@
+{
+  "id": "boxing",
+  "name": "Knockout",
+  "version": "1.2.0",
+  "papertop": "1.15",
+  "description": "8-bit boxing seen from behind your fighter: read each opponent's tell, dodge, block and counter through six bouts, then defend your title.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "boxing-glove",
+  "tile": ["#FFD6E0", "#E8577A"],
+  "width": 480,
+  "height": 560,
+  "minWidth": 320,
+  "minHeight": 440,
+  "fullscreen": "landscape",
+  "keywords": "game boxing boxer fight punch knockout arcade retro",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "The first opponent’s card before the bout"}, {"file": "store/2.webp", "alt": "In the ring, seen from behind your boxer"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

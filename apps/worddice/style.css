@@ -1,0 +1,61 @@
+/* ---------- Word Dice ---------- */
+.win-body.wd { display: flex; flex-direction: column; overflow: hidden; container-type: size; }
+.wd-hud { padding: 10px 12px; }
+.wd-hud .game-stat { min-width: 58px; }
+.game-stat.wd-urgent strong { color: var(--accent-line); }
+.wd-main { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 0 12px 12px; }
+.wd-left { flex: none; display: flex; flex-direction: column; gap: 10px; }
+/* the board stays square and takes the room the word list leaves it */
+.wd-stage { display: grid; place-items: center; height: min(calc(100cqw - 24px), calc(100cqh - 250px)); min-height: 200px; container-type: size; }
+.wd-board { position: relative; width: min(100cqw, 100cqh); aspect-ratio: 1; box-sizing: border-box; padding: 6px; border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--surface-2, var(--card)); container-type: inline-size; }
+/* half a gap of padding puts die centres at (c + 0.5) / n of the box, where the trail draws them */
+.wd-inner { --g: 8px; position: relative; height: 100%; box-sizing: border-box; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--n), minmax(0, 1fr)); gap: var(--g); padding: calc(var(--g) / 2); touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
+.wd-die { display: grid; place-items: center; box-sizing: border-box; border: 1.5px solid var(--tile-edge); border-radius: 10px; background: #F4EFE4;
+  box-shadow: 2px 2px 0 var(--tile-edge); color: #1C1A17; font: 800 calc(50cqw / var(--n)) / 1 var(--font); transition: background 0.08s, transform 0.08s, box-shadow 0.08s; }
+.wd-die[data-long] span { font-size: 0.78em; letter-spacing: -0.02em; }
+.wd-die.on { background: var(--accent); transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--tile-edge); }
+.wd-die.last { background: #FFB997; box-shadow: 0 0 0 2.5px var(--tile-edge); }
+.wd-trail { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; overflow: visible; }
+.wd-trail polyline { fill: none; stroke: var(--accent-line); stroke-width: 0.13; stroke-linecap: round; stroke-linejoin: round; opacity: 0.5; }
+/* paused, loading: the letters are covered by cross-hatch, "not a surface" */
+.wd-board.hidden .wd-die { background: repeating-linear-gradient(45deg, var(--hatch) 0 1px, transparent 1px 7px), repeating-linear-gradient(-45deg, var(--hatch) 0 1px, transparent 1px 7px), var(--card); }
+.wd-board.hidden .wd-die span, .wd-board.hidden .wd-trail { visibility: hidden; }
+.wd-cover { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 16px; border-radius: 13px; background: color-mix(in srgb, var(--surface) 45%, transparent); }
+.wd-cover[hidden] { display: none; }
+.wd-msg { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+
+.wd-bar { display: flex; align-items: center; gap: 6px; min-height: 40px; }
+.wd-word { flex: 1; min-width: 0; display: flex; align-items: center; height: 40px; padding: 0 12px; box-sizing: border-box; border: 1.5px solid var(--line); border-radius: 10px;
+  background: var(--card); font: 800 18px var(--font); letter-spacing: 0.08em; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.wd-word.empty { border-style: dashed; border-color: var(--dash, var(--line)); color: var(--muted); font: 500 13px var(--font); letter-spacing: 0; }
+.wd-word.off { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.wd-word.flash { font-size: 15px; letter-spacing: 0.04em; }
+.wd-word.good { background: #D7F5A8; color: #1C1A17; }
+.wd-word.dup { border-style: dashed; color: var(--muted); }
+.wd-word.bad { color: #C7322B; background: repeating-linear-gradient(45deg, rgba(199, 50, 43, 0.14) 0 1px, transparent 1px 6px), var(--card); animation: wd-nope 0.25s; }
+:root[data-theme='dark'] .wd-word.bad { color: #FF8A80; }
+@keyframes wd-nope { 25% { translate: -4px 0; } 75% { translate: 4px 0; } }
+.wd-bar .btn.icon { width: 40px; height: 40px; justify-content: center; flex: none; }
+.wd-bar.idle .btn { visibility: hidden; }
+
+.wd-side { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px; border: 1.5px dashed var(--dash, var(--line)); border-radius: 12px; padding: 8px 10px; }
+.wd-list-head { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+.wd-list { flex: 1; min-height: 0; overflow: auto; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 5px; }
+.wd-chip { display: inline-flex; align-items: baseline; gap: 4px; padding: 2px 8px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); font: 700 12px var(--mono); letter-spacing: 0.03em; }
+.wd-chip small { font-size: 10px; color: var(--accent-line); }
+.wd-chip.new { animation: wd-pop 0.25s ease-out; background: #D7F5A8; color: #1C1A17; }
+.wd-chip.missed { border-style: dashed; border-color: var(--dash, var(--line)); background: none; color: var(--muted); font-weight: 500; }
+.wd-chip.missed small { color: var(--muted); }
+@keyframes wd-pop { from { transform: scale(0.6); } 60% { transform: scale(1.08); } }
+.wd-best { margin-left: auto; }
+
+/* wide windows: the words sit beside the board */
+@container (min-width: 600px) {
+  .wd-main { flex-direction: row; }
+  .wd-left { flex: 1; min-width: 0; min-height: 0; }
+  .wd-stage { flex: 1; height: auto; min-height: 0; }
+  .wd-side { flex: none; width: clamp(180px, 34cqw, 280px); }
+}
+@media (prefers-reduced-motion: reduce) { .wd-chip.new, .wd-word.bad { animation: none; } }

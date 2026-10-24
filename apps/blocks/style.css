@@ -1,0 +1,20 @@
+/* ---------- Blocks ---------- */
+.win-body.blk { display: flex; flex-direction: column; overflow: hidden; container-type: size; }
+.blk-main { flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-start; gap: 12px; padding: 12px; }
+/* the well keeps its shape (--blk-ratio, set for the chosen width) and is as tall as the window lets it
+   be: the height there is, or what the width there is allows */
+.blk-stage { position: relative; height: min(100%, calc((100cqw - 150px) * var(--blk-tall, 1.667))); aspect-ratio: var(--blk-ratio, 12 / 20); flex: none; }
+.blk-width { width: 100%; }
+.blk-canvas { width: 100%; height: 100%; display: block; border: 1.5px solid var(--line); border-radius: 10px; box-sizing: border-box; touch-action: none; }
+.blk-overlay { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 18px; font-weight: 700; border-radius: 10px; pointer-events: none;
+  background: color-mix(in srgb, var(--card) 76%, transparent); }
+.blk-side { display: flex; flex-direction: column; gap: 10px; width: 108px; flex: none; }
+.blk-box, .blk-stats { border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); padding: 6px 8px; }
+.blk-box { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.blk-box small, .blk-stats small { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.blk-mini { width: 64px; height: 48px; }
+.blk-stats { display: grid; gap: 1px; }
+.blk-stats strong { font: 700 16px var(--mono); margin-bottom: 4px; }
+.blk-pad { display: none; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0 12px 12px; }
+.blk-pad .btn { justify-content: center; font-size: 18px; padding: 10px 0; }
+@media (hover: none), (pointer: coarse) { .blk-pad { display: grid; } }

@@ -1,0 +1,19 @@
+{
+  "id": "wordguess",
+  "name": "Guesswork",
+  "version": "1.2.0",
+  "papertop": "1.15",
+  "description": "Guess the five-letter word in six tries. A daily word shared by every player, unlimited practice words, hard mode, streak stats and a shareable result.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "squares-four",
+  "tile": ["#E0F2D0", "#A8D98A"],
+  "width": 420,
+  "height": 640,
+  "minWidth": 330,
+  "minHeight": 540,
+  "keywords": "game word guess five letters daily puzzle",
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Three guesses in, with the letters marked in place, elsewhere or not in the word"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

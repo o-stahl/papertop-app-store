@@ -1,0 +1,12 @@
+/* Snake */
+.win-body.snake { display: flex; flex-direction: column; align-items: center; padding: 10px; gap: 8px; overflow: hidden; }
+.snake-hud { width: min(100%, 360px); justify-content: center; }
+.snake-stage { position: relative; width: min(100%, 360px); aspect-ratio: 1; flex: 0 1 auto; max-height: calc(100% - 90px); }
+.snake-canvas { width: 100%; height: 100%; border: 1.5px solid var(--line); border-radius: 12px; box-sizing: border-box; box-shadow: var(--shadow-sm); touch-action: none; display: block; object-fit: contain; }
+.snake-overlay { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; border-radius: 12px; pointer-events: none; }
+.snake-pad { display: grid; grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(2, 34px); gap: 4px; }
+.snake-pad [data-k='ArrowUp'] { grid-column: 2; }
+.snake-pad [data-k='ArrowLeft'] { grid-column: 1; grid-row: 2; }
+.snake-pad [data-k='ArrowDown'] { grid-column: 2; grid-row: 2; }
+.snake-pad [data-k='ArrowRight'] { grid-column: 3; grid-row: 2; }
+@media (hover: hover) and (pointer: fine) { .snake-pad { display: none; } .snake-stage { max-height: calc(100% - 30px); } }

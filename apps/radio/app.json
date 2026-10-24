@@ -1,0 +1,21 @@
+{
+  "id": "radio",
+  "name": "Radio",
+  "version": "1.1.0",
+  "papertop": "1.15",
+  "description": "Listen to live internet radio from the radio-browser.info directory. Browse by genre or country, search by name and keep favorite stations.",
+  "author": "Otto Stahl",
+  "license": "MIT",
+  "icon": "radio",
+  "tile": ["#FFD48A", "#F5A524"],
+  "width": 720,
+  "height": 580,
+  "minWidth": 340,
+  "minHeight": 420,
+  "single": true,
+  "keywords": "internet radio stations stream music live fm",
+  "permissions": {"network": ["*"]},
+  "store": {"cover": "store/cover.webp", "screenshots": [{"file": "store/1.webp", "alt": "Browsing stations by genre, with the player at the bottom"}]},
+  "scripts": ["main.js"],
+  "styles": ["style.css"]
+}

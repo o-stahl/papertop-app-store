@@ -145,7 +145,8 @@ Changes to `tools/`, the workflows or the docs are reviewed on their own.
 
 ## Updates and removal
 
-To update an app, change its files and raise `version`. Everyone who has it installed sees an Update
+To update an app, change its files and raise `version`. [Notes on some of the apps](docs/app-notes.md)
+describe their rules and file formats. Everyone who has it installed sees an Update
 button in the Store. If the update asks for more than the version before, the new permissions are marked
 on the update sheet.
 

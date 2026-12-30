@@ -268,7 +268,7 @@
   {
    "id": "checkers",
    "name": "Checkers",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Play checkers, also known as English draughts, against the computer on three levels. Forced captures, multi-jumps, crowned kings and take-back of your moves.",
    "author": "Otto Stahl",
@@ -306,14 +306,14 @@
     ]
    },
    "path": "apps/checkers",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 22084,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 22126,
    "files": [
     {
      "name": "app.json",
      "size": 762,
-     "sha256": "8997754e7bc4a9bd921359dc2c937c5290d2b5d8a771b032c87a22573fe1a518"
+     "sha256": "c6495010dde6477da6971c27104730196688d43b0f20da24e1b811137ed9f8e8"
     },
     {
      "name": "main.js",
@@ -322,8 +322,8 @@
     },
     {
      "name": "style.css",
-     "size": 1777,
-     "sha256": "a2714db8007ab987477c52353548ba3a7e28c58430104348f4af969601abd6d6"
+     "size": 1819,
+     "sha256": "fc3a50ed04d0bb2bf7857b77b965e0f724cc3b7c87ba851b28706907c4f70ab5"
     }
    ]
   },
@@ -400,7 +400,7 @@
   {
    "id": "flashcards",
    "name": "Flashcards",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Study two-sided flashcards scheduled by spaced repetition, grade answers from Again to Easy, import cards from CSV, and track your streak and stats.",
    "author": "Otto Stahl",
@@ -451,14 +451,14 @@
     ]
    },
    "path": "apps/flashcards",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 44520,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 44614,
    "files": [
     {
      "name": "app.json",
      "size": 1067,
-     "sha256": "fa01fd60cd97f1d2113cf400589d7c9c0941a30fd287cde029676039ed22f86e"
+     "sha256": "0f3778816378582ddedf84c56618c65a8d0356055097b71c1a6df031e500169c"
     },
     {
      "name": "main.js",
@@ -467,8 +467,8 @@
     },
     {
      "name": "style.css",
-     "size": 10605,
-     "sha256": "bc57cab2b366414e0df3d9f1f5c7403f3d98f9d6ff5bafecc0f117b570003a80"
+     "size": 10699,
+     "sha256": "4d706ec1597e4323df6665f3cda8c6da98acfe9595b9b54d6e198f7300f1ea59"
     }
    ]
   },
@@ -597,7 +597,7 @@
   {
    "id": "mahjong",
    "name": "Mahjong",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Clear Mahjong solitaire layouts by matching pairs of free tiles. Turtle, Pyramid and Little layouts, solvable deals, hints, undo, shuffle and best times.",
    "author": "Otto Stahl",
@@ -642,14 +642,14 @@
     ]
    },
    "path": "apps/mahjong",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 25128,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 25170,
    "files": [
     {
      "name": "app.json",
      "size": 844,
-     "sha256": "d2a5e60862e66428e47275d5dcedc0b0bef205ddfd37981d462104d035611f96"
+     "sha256": "4f54859f7e17b521eb1902d3c58f375c1663182631747210d6f470f197727856"
     },
     {
      "name": "main.js",
@@ -658,15 +658,15 @@
     },
     {
      "name": "style.css",
-     "size": 3398,
-     "sha256": "97ad7ffd6135782234a1362d649e7f783022fd47a33b2cf7cf1f7a4464fa504b"
+     "size": 3440,
+     "sha256": "a1956baeba2e9fbe9b0079645004ab2d6e424e5acc1d4e1b53c0a478b8a78808"
     }
    ]
   },
   {
    "id": "memory",
    "name": "Memory",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Turn over two cards at a time and find every matching pair in as few turns as you can. Play a 4 × 4 board with 8 pairs or 6 × 6 with 18.",
    "author": "Otto Stahl",
@@ -704,14 +704,14 @@
     ]
    },
    "path": "apps/memory",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 8552,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 8607,
    "files": [
     {
      "name": "app.json",
      "size": 708,
-     "sha256": "df4342ccf7b934e26a75110a6c2c1beb4419ad29d16fe30ae1e51e05fe3b0f43"
+     "sha256": "e0f2a1ace2bfc0c79dfdc10d5f544809a0122cd8652efe856628b97aad85ce07"
     },
     {
      "name": "main.js",
@@ -720,8 +720,8 @@
     },
     {
      "name": "style.css",
-     "size": 2242,
-     "sha256": "943425245274dd8c4d80c11075daf607aed98261748dd78cf3393b32936e97e3"
+     "size": 2297,
+     "sha256": "616293def4ad106306ad269767f9bb0bb272ac899265118595ead96d220b7f18"
     }
    ]
   },
@@ -789,7 +789,7 @@
   {
    "id": "piano",
    "name": "Piano",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Play an on-screen piano, write notes in a piano roll and record multitrack loops with synth and drum sounds. Songs save as .tune files in your browser.",
    "author": "Otto Stahl",
@@ -826,14 +826,14 @@
     ]
    },
    "path": "apps/piano",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 42000,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 42023,
    "files": [
     {
      "name": "app.json",
      "size": 799,
-     "sha256": "ce8bbc751629027125af5074d1d9533b318da07c0ba174906d700e4b58b8a817"
+     "sha256": "d71241c851250747521342c5d3628f2466ed1e201f6b5f8ae520b94c978da841"
     },
     {
      "name": "main.js",
@@ -842,15 +842,15 @@
     },
     {
      "name": "style.css",
-     "size": 8707,
-     "sha256": "2ed429d6bbca1fce454883edccf36ca75c378420fe51b7669abf132306136d25"
+     "size": 8730,
+     "sha256": "c22d91ca3abbfddb55db4df8cae28707f7b2d60b870f87c3ed869568c7e227c7"
     }
    ]
   },
   {
    "id": "radio",
    "name": "Radio",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Listen to live internet radio from the radio-browser.info directory. Browse by genre or country, search by name and keep favorite stations.",
    "author": "Otto Stahl",
@@ -893,14 +893,14 @@
     ]
    },
    "path": "apps/radio",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 28574,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 28709,
    "files": [
     {
      "name": "app.json",
      "size": 777,
-     "sha256": "245ad5389ce5a9ec27b3d3036bfc3224f84906587adaef40d48aec72f0cc7c2a"
+     "sha256": "b8676cc9d5809d0e7a13f1152d7e60b64eb487b3a49e35b8174a331e7fb8aff8"
     },
     {
      "name": "main.js",
@@ -909,8 +909,8 @@
     },
     {
      "name": "style.css",
-     "size": 7700,
-     "sha256": "8e3f0af0bdc76b1ca0bffc69f2a991bbc5f8f41b23df157c0655e7dff69675d1"
+     "size": 7835,
+     "sha256": "fad9cad8ce48a139913cb28ff7ee6f6a5f5f370b993648908d191e3228c13c51"
     }
    ]
   },
@@ -979,7 +979,7 @@
   {
    "id": "salpakan",
    "name": "Salpakan",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Play Salpakan, the Filipino Game of the Generals, against the computer: 21 pieces of hidden rank per side on a 9 × 8 board, an arbiter and three levels.",
    "author": "Otto Stahl",
@@ -1025,14 +1025,14 @@
     ]
    },
    "path": "apps/salpakan",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 33188,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 33180,
    "files": [
     {
      "name": "app.json",
      "size": 873,
-     "sha256": "f95902eb918b7db484d64252ab3ae0afaf4ceff26e6d590d3bbccbdc351f0634"
+     "sha256": "ccd6cc1ce3ed427ba6570c92a5a66da33dd6a0d1c49ccace1dc414e01cc0e302"
     },
     {
      "name": "main.js",
@@ -1041,8 +1041,8 @@
     },
     {
      "name": "style.css",
-     "size": 5030,
-     "sha256": "5b49863ee38d264ed5f39d10ad765bce7c1d44c19f6196861777a180e12d1c10"
+     "size": 5022,
+     "sha256": "364fbd0c535c2931ac1453d9e12d3983758e26412301200434c1bea2e58aaac1"
     }
    ]
   },
@@ -1179,7 +1179,7 @@
   {
    "id": "whiteboard",
    "name": "Whiteboard",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Draw flowcharts, diagrams and mind maps on an endless canvas with shapes, sticky notes and connectors. Save .board files and export PNG or SVG images.",
    "author": "Otto Stahl",
@@ -1217,14 +1217,14 @@
     ]
    },
    "path": "apps/whiteboard",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 81072,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 81093,
    "files": [
     {
      "name": "app.json",
      "size": 936,
-     "sha256": "ffdeee55804edf37ef215cda0e9d7c59cfaa30fcc3dc879f270a8c4582230589"
+     "sha256": "b2d37625c03b4f103f51f0ef31936ddc82072dc109bfd6b53ab0fa07f34d9243"
     },
     {
      "name": "main.js",
@@ -1233,15 +1233,15 @@
     },
     {
      "name": "style.css",
-     "size": 5123,
-     "sha256": "9ae56e446f8097f10f8a66de32849010975e6c47a9668f0fce25cfd7c6436b6c"
+     "size": 5144,
+     "sha256": "5ce2b1f6eeaad98582b50e4ad202ce6f386a76eb32a01e01958cd2c38eb1352b"
     }
    ]
   },
   {
    "id": "wiki",
    "name": "Wiki",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "papertop": "1.15",
    "description": "Read English Wikipedia in a clean window: search with suggestions, section contents, back and forward, plus the featured article and picture of the day.",
    "author": "Otto Stahl",
@@ -1284,14 +1284,14 @@
     ]
    },
    "path": "apps/wiki",
-   "commit": "3874636c5d8bf6f4dffa70c4fabee9ed4c0f3def",
-   "updated": "2026-10-25",
-   "size": 34845,
+   "commit": "02f178f712ec7fec77d55fec10aca13d2c0d21e8",
+   "updated": "2026-12-30",
+   "size": 34866,
    "files": [
     {
      "name": "app.json",
      "size": 804,
-     "sha256": "a610dd8dedccf9d304ec4def0eae18b723d44b7a4e1285c2fa22b00d23593091"
+     "sha256": "f1f1769448e854e0900ba0b116bc36c997f9c8e75b53673cd9c1f653c5d71fb7"
     },
     {
      "name": "main.js",
@@ -1300,8 +1300,8 @@
     },
     {
      "name": "style.css",
-     "size": 10181,
-     "sha256": "aeedaace2e345937c1a80008d1d9972daeaf7f0a6a23452365b801f37cb5c1d1"
+     "size": 10202,
+     "sha256": "6b1e1b742fdff875ba72d93c3904c413f0897203387bf3b913bf6f36aa78028b"
     }
    ]
   },

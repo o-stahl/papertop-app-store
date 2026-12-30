@@ -4,7 +4,7 @@
 .piano-key small { font-size: 10px; color: #999; }
 .piano-key.black { flex: 0 0 0; z-index: 2; }
 .piano-key.black { position: relative; margin: 0; border: 0; padding: 0; }
-.piano-key.black::before { content: ''; position: absolute; top: 0; left: -14px; width: 28px; height: 62%; background: var(--tile-ink); border: 1.5px solid var(--line); border-top: 0; border-radius: 0 0 5px 5px; }
+.piano-key.black::before { content: ''; position: absolute; top: 0; left: -14px; width: 28px; height: 62%; background: #1C1A17; border: 1.5px solid var(--line); border-top: 0; border-radius: 0 0 5px 5px; }
 .piano-key.black span { position: absolute; top: calc(62% - 18px); left: -14px; width: 28px; text-align: center; color: #aaa; z-index: 1; pointer-events: none; }
 .piano-key.down { background: linear-gradient(color-mix(in srgb, var(--accent) 30%, #fff), color-mix(in srgb, var(--accent) 50%, #fff)); }
 .piano-key.black.down::before { background: var(--accent); }
@@ -13,11 +13,11 @@
 .win-body.daw { display: flex; flex-direction: column; overflow: hidden; }
 .daw-toolbar { gap: 4px; }
 .daw-tb { padding: 4px 7px; }
-.daw-tb .ph-duotone { font-size: 16px; vertical-align: -3px; }
+.daw-tb :is(.papertop-icon, .ph-duotone) { font-size: 16px; vertical-align: -3px; }
 .daw-tb.on { background: var(--app-sel); border-style: dashed; }
-.daw-rec .ph-duotone { color: #E5484D; }
+.daw-rec :is(.papertop-icon, .ph-duotone) { color: #E5484D; }
 .daw-rec.on { background: #E5484D; border-style: solid; }
-.daw-rec.on .ph-duotone { color: #fff; animation: pet-pulse 1s ease-in-out infinite; }
+.daw-rec.on :is(.papertop-icon, .ph-duotone) { color: #fff; animation: pet-pulse 1s ease-in-out infinite; }
 .daw-num { width: 64px; padding: 4px 6px; }
 .daw-sel { width: auto; padding: 4px 6px; }
 .daw-unit { font: 11px var(--mono); margin-right: 4px; }
@@ -46,7 +46,7 @@
 .daw-inst { flex: none; padding: 2px 4px; border: 1.5px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); font: 11px var(--font); }
 .daw-vol { flex: 1; min-width: 0; accent-color: var(--accent-line); }
 .daw-lane { position: relative; min-height: 50px; cursor: pointer; background: repeating-linear-gradient(to right, transparent 0 calc(25% - 1px), var(--dash) calc(25% - 1px) 25%); }
-.daw-lane i { position: absolute; height: 5px; margin-top: -2px; background: var(--trk-l); border: 1px solid var(--tile-ink); border-radius: 2px; box-sizing: border-box; }
+.daw-lane i { position: absolute; height: 5px; margin-top: -2px; background: var(--trk-l); border: 1px solid #1C1A17; border-radius: 2px; box-sizing: border-box; }
 :root[data-theme='dark'] .daw-lane i { background: var(--trk-d); }
 .daw-lane-head { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1.5px solid var(--accent-line); pointer-events: none; }
 .daw-add { display: inline-flex; align-items: center; gap: 5px; margin: 6px 8px; padding: 4px 10px; border: 1.5px dashed var(--dash); border-radius: 8px; background: none; color: var(--text); font-weight: 600; cursor: pointer; }
@@ -71,9 +71,9 @@
 .roll-row.black { background: color-mix(in srgb, var(--text) 5%, transparent); }
 .roll-row.c { border-bottom: 1.5px solid var(--dash); }
 .roll-notes { position: absolute; inset: 0; }
-.roll-note { position: absolute; height: 12px; box-sizing: border-box; padding: 0 3px; border: 1.5px solid var(--tile-ink); border-radius: 3px; background: var(--trk-l); color: var(--tile-ink); font: 700 8.5px var(--mono); line-height: 9px; overflow: hidden; white-space: nowrap; cursor: grab; }
+.roll-note { position: absolute; height: 12px; box-sizing: border-box; padding: 0 3px; border: 1.5px solid #1C1A17; border-radius: 3px; background: var(--trk-l); color: #1C1A17; font: 700 8.5px var(--mono); line-height: 9px; overflow: hidden; white-space: nowrap; cursor: grab; }
 :root[data-theme='dark'] .roll-note { background: var(--trk-d); }
-.roll-note::after { content: ''; position: absolute; top: 1px; bottom: 1px; right: 1px; width: 3px; border-radius: 2px; background: color-mix(in srgb, var(--tile-ink) 35%, transparent); cursor: ew-resize; }
+.roll-note::after { content: ''; position: absolute; top: 1px; bottom: 1px; right: 1px; width: 3px; border-radius: 2px; background: color-mix(in srgb, #1C1A17 35%, transparent); cursor: ew-resize; }
 .roll-note.selected { outline: 1.5px dashed var(--line); outline-offset: 1.5px; }
 .roll-ghost { position: absolute; height: 12px; box-sizing: border-box; border: 1px dashed var(--dash); border-radius: 3px; pointer-events: none; }
 .roll-playhead { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1.5px solid var(--accent-line); pointer-events: none; z-index: 1; }

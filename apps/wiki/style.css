@@ -74,7 +74,7 @@
 .wk-empty { margin: 60px auto; max-width: 320px; text-align: center; color: var(--muted); }
 .wk-empty h2 { margin: 6px 0 2px; color: var(--text); font-weight: 800; }
 .wk-empty .papertop-glyph { font-size: 52px; color: var(--text); }
-:root .wk-empty .ph-duotone:before { color: var(--accent); opacity: 1; }
+:root .wk-empty :is(.papertop-icon, .ph-duotone):before { color: var(--accent); opacity: 1; }
 .wk-results { list-style: none; margin: 0; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
 .wk-hit { width: 100%; display: flex; flex-direction: column; gap: 3px; text-align: left; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); cursor: pointer; }
 .wk-hit:hover, .wk-hit:focus-visible { background: var(--app-sel); outline: none; }

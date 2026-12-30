@@ -17,7 +17,7 @@
 .sp-cell.target.foe::after { inset: 1px; z-index: 2; border: 2px dashed var(--accent-line); border-radius: 8px; background: none; }
 
 .sp-piece { position: absolute; inset: 3px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
-  border: 1.5px solid var(--tile-edge); border-radius: 7px; box-shadow: 2px 2px 0 var(--tile-edge); color: var(--tile-ink); container-type: size; }
+  border: 1.5px solid var(--tile-edge); border-radius: 7px; box-shadow: 2px 2px 0 var(--tile-edge); color: #1C1A17; container-type: size; }
 .sp-piece.you { background: #F4B8D8; }
 .sp-piece.cpu { background: repeating-linear-gradient(45deg, var(--tile-edge) 0 1.2px, transparent 1.2px 5px), #BFE0FF; }
 .sp-piece.cpu.shown { background: repeating-linear-gradient(45deg, rgba(28, 26, 23, 0.14) 0 1px, transparent 1px 5px), #BFE0FF; border-style: dashed; }

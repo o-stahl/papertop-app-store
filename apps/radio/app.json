@@ -1,7 +1,7 @@
 {
   "id": "radio",
   "name": "Radio",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "papertop": "1.15",
   "description": "Listen to live internet radio from the radio-browser.info directory. Browse by genre or country, search by name and keep favorite stations.",
   "author": "Otto Stahl",

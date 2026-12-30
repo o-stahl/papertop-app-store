@@ -15,12 +15,12 @@
 /* The face glyph is the desktop icon's: 46px with the thin outline (≈1.5px, like every other line).
    When cards are too small for that, the regular icon at 26px keeps the same line weight. */
 .mem-face { container-type: size; }
-.mem-face .papertop-glyph { font-size: 46px; color: var(--tile-ink); }
-:root .mem-face .ph-duotone:before { color: #FFFFFF; opacity: 1; }
+.mem-face .papertop-glyph { font-size: 46px; color: #1C1A17; }
+:root .mem-face :is(.papertop-icon, .ph-duotone):before { color: #FFFFFF; opacity: 1; }
 @container (max-width: 66px) {
   .mem-face .papertop-glyph { font-size: 26px; }
-  .mem-face .papertop-glyph > .ph-thin { display: none; }
-  .mem-face .papertop-glyph > .ph-duotone::after { display: inline; }
+  .mem-face .papertop-glyph > :is(.papertop-line, .ph-thin) { display: none; }
+  .mem-face .papertop-glyph > :is(.papertop-icon, .ph-duotone)::after { display: inline; }
 }
 .mem-card.done .mem-face { box-shadow: none; transform: rotateY(180deg) translate(-2px, 2px); }
 .mem-card.done { cursor: default; }

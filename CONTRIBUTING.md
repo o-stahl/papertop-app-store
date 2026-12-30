@@ -81,7 +81,7 @@ your app, like `wk-` in Wiki.
   "Needs Papertop …" in place of Install.
 - `description`: 20 to 300 characters, shown in the Store.
 - `license`: the code's license. Every app here is open source.
-- `icon`: a [Phosphor](https://phosphoricons.com) icon name. `tile`: its two colours (light, dark).
+- `icon`: the name of one of Papertop's icons, like `dice-five`. `tile`: its two colours (light, dark).
 - `permissions`: what it asks for: folders, other apps' data, network hosts (`"*"` for any site).
   Each one is listed with a checkbox when someone installs the app, and they can untick it. Ask only for
   what the app needs. The camera and microphone don't work in the sandbox yet (browsers refuse them to

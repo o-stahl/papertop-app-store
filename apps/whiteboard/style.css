@@ -40,7 +40,7 @@
 .wb-tool { position: relative; flex: none; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1.5px solid transparent; border-radius: 10px; background: none; color: var(--text); font-size: 19px; cursor: pointer; }
 .wb-tool:hover { background: var(--hover); }
 .wb-tool.active { border-color: var(--accent-line); background: color-mix(in srgb, var(--accent) 20%, transparent); }
-:root .wb-tool.active .ph-duotone:before { color: var(--accent); opacity: 1; }
+:root .wb-tool.active :is(.papertop-icon, .ph-duotone):before { color: var(--accent); opacity: 1; }
 /* the shapes tool opens a menu: a small corner mark says so */
 .wb-more { position: absolute; right: 3px; bottom: 3px; width: 0; height: 0; border-left: 5px solid transparent; border-bottom: 5px solid currentColor; opacity: 0.55; }
 @container (max-width: 400px) { .wb-tools { gap: 0; padding: 3px; } .wb-tool { width: 38px; } }

@@ -17,9 +17,9 @@
 .mj-tile[hidden] { display: none; }
 .mj-face { position: absolute; inset: 1px; display: grid; place-items: center; border-radius: inherit; pointer-events: none; }
 .mj-face svg { width: 100%; height: 100%; display: block; }
-.mj-icon .ph-duotone { font-size: calc(var(--w) * 0.62); }
+.mj-icon :is(.papertop-icon, .ph-duotone) { font-size: calc(var(--w) * 0.62); }
 .mj-icon.flower { color: #D6336C; } .mj-icon.season { color: #2E8F57; }
-:root .mj-icon .ph-duotone:before { opacity: 0.35; }
+:root .mj-icon :is(.papertop-icon, .ph-duotone):before { opacity: 0.35; }
 .mj-icon b { position: absolute; left: 11%; top: 5%; font: 700 calc(var(--w) * 0.19) / 1 system-ui, sans-serif; color: #1C1A17; opacity: 0.55; }
 .mj-tile:hover:not(.blocked) { background: #FFF6E6; }
 .mj-tile.sel { background: #FFC9A3; transform: translate(-1px, -1px); }

@@ -142,7 +142,7 @@ for (const id of existsSync(APPS) ? readdirSync(APPS).sort() : []) {
   if (m.papertop != null && !papertopVersion.test(m.papertop)) fail(id, 'papertop: the lowest Papertop version it needs, like 1.15');
   if (typeof m.description !== 'string' || m.description.length < 20 || m.description.length > 300) fail(id, 'description: 20 to 300 characters');
   if (typeof m.license !== 'string' || !m.license.trim()) fail(id, 'license: the code’s license (MIT, Apache-2.0, …)');
-  if (!/^[a-z0-9-]+$/.test(m.icon || '')) fail(id, 'icon: a Phosphor icon name, like dice-five');
+  if (!/^[a-z0-9-]+$/.test(m.icon || '')) fail(id, 'icon: the name of one of Papertop’s icons, like dice-five');
   if (!Array.isArray(m.tile) || m.tile.length !== 2 || !m.tile.every((c) => colour.test(c))) fail(id, 'tile: two colours, like ["#F2D2BD", "#D9936A"]');
   if (m.runtime === 'native') fail(id, 'runtime: Store apps run sandboxed; “native” isn’t allowed');
   if (m.widget) fail(id, 'widget: widgets aren’t in the Store yet');

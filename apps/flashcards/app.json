@@ -1,7 +1,7 @@
 {
   "id": "flashcards",
   "name": "Flashcards",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "papertop": "1.15",
   "description": "Study two-sided flashcards scheduled by spaced repetition, grade answers from Again to Easy, import cards from CSV, and track your streak and stats.",
   "author": "Otto Stahl",

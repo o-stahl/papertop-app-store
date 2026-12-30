@@ -1,7 +1,7 @@
 {
   "id": "piano",
   "name": "Piano",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "papertop": "1.15",
   "description": "Play an on-screen piano, write notes in a piano roll and record multitrack loops with synth and drum sounds. Songs save as .tune files in your browser.",
   "author": "Otto Stahl",

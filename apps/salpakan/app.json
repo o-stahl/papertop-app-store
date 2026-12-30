@@ -1,7 +1,7 @@
 {
   "id": "salpakan",
   "name": "Salpakan",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "papertop": "1.15",
   "description": "Play Salpakan, the Filipino Game of the Generals, against the computer: 21 pieces of hidden rank per side on a 9 × 8 board, an arbiter and three levels.",
   "author": "Otto Stahl",

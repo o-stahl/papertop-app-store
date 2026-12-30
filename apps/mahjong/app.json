@@ -1,7 +1,7 @@
 {
   "id": "mahjong",
   "name": "Mahjong",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "papertop": "1.15",
   "description": "Clear Mahjong solitaire layouts by matching pairs of free tiles. Turtle, Pyramid and Little layouts, solvable deals, hints, undo, shuffle and best times.",
   "author": "Otto Stahl",
